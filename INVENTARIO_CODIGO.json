@@ -1,0 +1,1238 @@
+[
+  {
+    "archivo": ".dockerignore",
+    "sha256": "733156bb7ea2839f10025bc9a08a8f8ed8d5cef2d5fba2fc3906f21651ea918f"
+  },
+  {
+    "archivo": "app/__init__.py",
+    "sha256": "acbecb8c4d0578a43228afdcc40948343178d959b0a60e564f521af92f4dbafa"
+  },
+  {
+    "archivo": "app/administracion.py",
+    "sha256": "2c64073b321295510d4ba891b05968cf98261ae2e5004fcef1559351ef203283"
+  },
+  {
+    "archivo": "app/auth.py",
+    "sha256": "bc9dbc534028bfb2002aeed8c2f08fa4feaaf0827723f4ea2878d9e32bb80910"
+  },
+  {
+    "archivo": "app/campos.py",
+    "sha256": "dfef0f6917fce751dc061dc0ea16eb9aebf4d56f2617252714a2937077576f5a"
+  },
+  {
+    "archivo": "app/cargar.py",
+    "sha256": "ff4a88455563cc33b7488934c6f2e20ba12a7a66cd298d6a5dd69af7cc2570b9"
+  },
+  {
+    "archivo": "app/catalogo.py",
+    "sha256": "1d671ece3108a9aa595310960e21fcf023607dfa989e756c821f97f58ef97685"
+  },
+  {
+    "archivo": "app/config.py",
+    "sha256": "e1cc95977b315387d41fc76ebbefbe43c929fa01e16e39b2e733cf3a30658bf8"
+  },
+  {
+    "archivo": "app/controllers/__init__.py",
+    "sha256": "a6b6b601259afcc65123f027e8aacfd2321a97866137791595ff5256b56ae940"
+  },
+  {
+    "archivo": "app/controllers/acceso.py",
+    "sha256": "bf941ac22cf06dc624ae76342a07c7387cbd771caf86371d38d9a1b10a0b4957"
+  },
+  {
+    "archivo": "app/controllers/admin_permisos.py",
+    "sha256": "38c092d06d5899507fa4c3804dc70079dcbc7f00188f32d02d1cba076419e836"
+  },
+  {
+    "archivo": "app/controllers/administracion.py",
+    "sha256": "091deb7d7c3dafecaf4526b880553950e0cce663445a2639d71ef9aef3251c13"
+  },
+  {
+    "archivo": "app/controllers/asignar_unidades.py",
+    "sha256": "2ccc3804bc5230673fea9987ad5c5419bdbf54100f9dd5e0614b9e58e292c76c"
+  },
+  {
+    "archivo": "app/controllers/avisos.py",
+    "sha256": "f433d39148e301cf04c12edd55a6f51a5fc9bead9db9c35227e1c27b517465e8"
+  },
+  {
+    "archivo": "app/controllers/bitacora.py",
+    "sha256": "fafc386720191b88bffc489f5e83bb30be379f3d66237cdc31af9757681fc8f6"
+  },
+  {
+    "archivo": "app/controllers/carga_proceso.py",
+    "sha256": "648ad3090a1c4ece82da9fe56ba46de641f7b732b0f3941a741a34954e5d0489"
+  },
+  {
+    "archivo": "app/controllers/cargas.py",
+    "sha256": "864dbef3fb2e8e0ff632f4a60364227f8424a5392ea7285ec8cb1d3f2c41dcd6"
+  },
+  {
+    "archivo": "app/controllers/consultas.py",
+    "sha256": "9d070942b4f6415571fcc2e0ed820e4ad19f3387878fbd26cb90340be9122d74"
+  },
+  {
+    "archivo": "app/controllers/correo_cambio.py",
+    "sha256": "7939d9eff463dd9de7c39b094349ae2429840f6925f142c454ac05fd7da0b0f7"
+  },
+  {
+    "archivo": "app/controllers/crear_ruteo.py",
+    "sha256": "bc174bee956310fec0e5daa0858f2ef4a3e068fa971540f0c74ad1fc4fbfc969"
+  },
+  {
+    "archivo": "app/controllers/dashboard.py",
+    "sha256": "46c30f5b708ee65c030144967d81e20b684918701c80d960029fabf6eddd56f0"
+  },
+  {
+    "archivo": "app/controllers/desco.py",
+    "sha256": "92ab89cbd3505c99da13993e8039836e353f6780de48dab5b41e27bbe03490cb"
+  },
+  {
+    "archivo": "app/controllers/despacho.py",
+    "sha256": "00df2bb02d4005d42b0c9a5a4a84495872a0ffef52d28a8955a5b9474abdf09b"
+  },
+  {
+    "archivo": "app/controllers/dividir_ruta.py",
+    "sha256": "c6b1f95e0a1472ed1eaa95397428bd4caf53aafa8093c21d88ae89dbeee84046"
+  },
+  {
+    "archivo": "app/controllers/documentos_pendientes.py",
+    "sha256": "4897b241fbe80f38a38b0e08abed89ae8a97afc4a99e0d30d40a901aedc031b1"
+  },
+  {
+    "archivo": "app/controllers/edicion.py",
+    "sha256": "eb1a0e41ddd3de8609467c5406a072a7a1dabc27ecb3ad0a0cd03a6a62007b6c"
+  },
+  {
+    "archivo": "app/controllers/estatus.py",
+    "sha256": "abc35f9d79807f2b2f126bad54b4b0626f797e193c5d3b0f6e2bea2223ea4f65"
+  },
+  {
+    "archivo": "app/controllers/ipmail.py",
+    "sha256": "401f22e77c49e33d8db8ce343fa3e3b7f37c798f6868fd206fae29ec2ad74271"
+  },
+  {
+    "archivo": "app/controllers/notas.py",
+    "sha256": "936fded549ac6a9baf0844cf3544d7baa2d279961cfd20addbc30195aa9229f5"
+  },
+  {
+    "archivo": "app/controllers/password_usuario.py",
+    "sha256": "d77aaba9719290ed94ed97fe39e921555a53bb68021289631217957c6a98923f"
+  },
+  {
+    "archivo": "app/controllers/pool_real.py",
+    "sha256": "2773b895784100e3e7499cf90951d367d1fd425745ca4d4181a4ccff59918d9c"
+  },
+  {
+    "archivo": "app/controllers/reacomodo.py",
+    "sha256": "499537b5a62a76b475a563e39e28b536dc1b04775bb83cce87392839da947cb0"
+  },
+  {
+    "archivo": "app/controllers/ruteo.py",
+    "sha256": "6862b782bc6af98699fdb38bafd5216f3e49d7b95a5e11dc40952899ed532c10"
+  },
+  {
+    "archivo": "app/controllers/security.py",
+    "sha256": "862b9a67a25f5ea9c4217be66ae6699d8ce9708eb6ddbb51959e4adad97838d1"
+  },
+  {
+    "archivo": "app/controllers/static_assets.py",
+    "sha256": "cb221aec7a43239afc82426fad9906a2e0e36744dfb02cb1a50574f2c764ff22"
+  },
+  {
+    "archivo": "app/controllers/transferencia.py",
+    "sha256": "43a2abe52ab5487d0775ed0b9c8e1c2991701b29528a0bd06d0cc71a7907bde3"
+  },
+  {
+    "archivo": "app/controllers/visibilidad.py",
+    "sha256": "f787dc90ba2cd5b9d7a73dd6e379f93964f40953f9e87f9d6e533a5cb5486020"
+  },
+  {
+    "archivo": "app/controllers/visibilidad_upload.py",
+    "sha256": "3e40cf650750852ab6d88259e21a31d92981cc09fa91d17217da66a374d0aff5"
+  },
+  {
+    "archivo": "app/db.py",
+    "sha256": "9e4aec83d578c53efd135a880db1634b839ec18d05597072dfbb7c4401e9047e"
+  },
+  {
+    "archivo": "app/desco_excel.py",
+    "sha256": "834d1e95df096ddb346d21a44fd81262142214d714eccd56e5d4daae9e20c79c"
+  },
+  {
+    "archivo": "app/desco_rangos.py",
+    "sha256": "d36a2b1eea39883dbcee08b0edebcecd92e22539f367cce16bf5d022a2e84613"
+  },
+  {
+    "archivo": "app/desco_vista.py",
+    "sha256": "4576afec1b8d479b098ac03683bc550125d844067bc7388efc6abbde07946969"
+  },
+  {
+    "archivo": "app/despacho.py",
+    "sha256": "95aed2db7998d7e55a4d3e3341e735036feb0a04d59c3e5198ccf43a1de38df6"
+  },
+  {
+    "archivo": "app/excel.py",
+    "sha256": "03a49ce5aecbdd1b694e3fc475411d7bf1df6a69ade3794aa53064ae236c5f37"
+  },
+  {
+    "archivo": "app/factory.py",
+    "sha256": "e1d16f88b7a0ccd7a8d86c7f798ee6319db863a2fdc014047ea3c3b08be962a0"
+  },
+  {
+    "archivo": "app/gestionar_cuenta.py",
+    "sha256": "ae3f22f9a8e428ff0013ddf6b4e17e56c1c5406269aabc605acd7eac0ad0d873"
+  },
+  {
+    "archivo": "app/importar.py",
+    "sha256": "cd45c8ee7f4a285bc8c3c7b9225e6d315241d40acfccf7e49035e2a046e92bce"
+  },
+  {
+    "archivo": "app/infrastructure/__init__.py",
+    "sha256": "6916505725a84fcada489e2e30b31cdd89c8897f9f5c42a9212419f280b3193f"
+  },
+  {
+    "archivo": "app/infrastructure/archivos_excel.py",
+    "sha256": "2e56df48f73a7327b3ac8d93e00a1a851de8eaa95cdc3fe34df03e2044096158"
+  },
+  {
+    "archivo": "app/infrastructure/database.py",
+    "sha256": "8f4ff5b303f55b02085e1770c2e315be33a4c6518339f20199ab751867e0da5d"
+  },
+  {
+    "archivo": "app/infrastructure/excel.py",
+    "sha256": "a6db27d502041f4c3f128fa10d224fcc32bb808b027eb5938810c14bf53a5ccd"
+  },
+  {
+    "archivo": "app/infrastructure/limites_http.py",
+    "sha256": "bf00cd8a8ec0f777ae4816350acab306154495212dfeba5ccba89c18dfae4be2"
+  },
+  {
+    "archivo": "app/infrastructure/migracion_campos_ruteo.py",
+    "sha256": "16425e01318fd635b79e039bfdf6328ff7bfb9682a90522e7dc646f9d0ca10d5"
+  },
+  {
+    "archivo": "app/infrastructure/migracion_desco.py",
+    "sha256": "325e5cc5a25669ffdecf945251e29542fd5e07a0520f81a932eb1a6afae88a19"
+  },
+  {
+    "archivo": "app/infrastructure/migracion_despacho.py",
+    "sha256": "eeb97da981c90d082bfa02c574fd89049506414be2e74f6f33f1ff7f3ab16c75"
+  },
+  {
+    "archivo": "app/infrastructure/migracion_perfil_usuario.py",
+    "sha256": "fb8c5c40624d2959e4caaaae1c3a43b9f3efd4f15374e83d51cc35430047ba1f"
+  },
+  {
+    "archivo": "app/infrastructure/migracion_transferencia_parcial.py",
+    "sha256": "2a9f4ec4592cd66ef4837e126ed6e92e717eb446f16eff0c3adb79cf21c9a73c"
+  },
+  {
+    "archivo": "app/infrastructure/ocr_portable.py",
+    "sha256": "550c30389b6eeff996f199806568dae2a63fc46f60473aac6018fb61696d30d9"
+  },
+  {
+    "archivo": "app/infrastructure/pdf_aislado.py",
+    "sha256": "c82f2b4ed191e0f279e0e5bfa1465b97a12df956a5927813c21990dadb54ed4a"
+  },
+  {
+    "archivo": "app/infrastructure/proxies.py",
+    "sha256": "5a43c72b4682eff86097b37b943f5507e8a7b91f79f4e5b8f9a1c3fdd477af84"
+  },
+  {
+    "archivo": "app/infrastructure/respaldo_jerarquia.py",
+    "sha256": "c0148dd39d815bff344d9b2992ea6b6560bdd0ec499c466814f9e5a3efef829b"
+  },
+  {
+    "archivo": "app/infrastructure/servidor.py",
+    "sha256": "19b34a1937d34c6b4211c557ac8e7decce54e2cd5a2347ac6581e47585e6c0ee"
+  },
+  {
+    "archivo": "app/infrastructure/visibilidad_ocr.ps1",
+    "sha256": "5d4df26e22a2c208eaab565cd84af636c2daa8572d77a661faa11960e0aab919"
+  },
+  {
+    "archivo": "app/main.py",
+    "sha256": "12e1257389bdb3527578309229d74dc808b514a3e2ce28e446aa666061661286"
+  },
+  {
+    "archivo": "app/migracion_desco.py",
+    "sha256": "18cecffd392c06d3354c14502da3daac88aada6a68a0cdf333a986cfae1dda68"
+  },
+  {
+    "archivo": "app/models/__init__.py",
+    "sha256": "d9037127485f62461411c4e8fbd5be2663274e5eeedd43bd543d653c18313e51"
+  },
+  {
+    "archivo": "app/models/entities.py",
+    "sha256": "2160a1efd20beb32aca6e71298f30d7fd771f0787e3659f1eefa03f864ebce96"
+  },
+  {
+    "archivo": "app/models/perfil_usuario.py",
+    "sha256": "3e3ed43d55e355599ac885bca911388c84dc417db863e43bbed47aeca007eb25"
+  },
+  {
+    "archivo": "app/models/recuperacion.py",
+    "sha256": "9b6438ba8d0b6b9840c3d383eadd70b9b60bbd30d981b400ef95b4fd078e2e3b"
+  },
+  {
+    "archivo": "app/models/seguridad.py",
+    "sha256": "3c319938d09a0ce708d46931550f361afca363013bd45ed38c9d304ac4ddc3cc"
+  },
+  {
+    "archivo": "app/notas_ruta.py",
+    "sha256": "c30aacdc1e3e59a3a0de510abb78259aaf645a2c46a3dc4bd6a901e52264ef23"
+  },
+  {
+    "archivo": "app/permisos.py",
+    "sha256": "01d4a06a1cd38a66e27db91da4e3d57c96816b8d430dc6739b4089f7c8883aea"
+  },
+  {
+    "archivo": "app/reglas.py",
+    "sha256": "c8c2964196cf66abdb09bfdbef658bb76bd3b27f60c1b24b05896a0bf2f975af"
+  },
+  {
+    "archivo": "app/respaldar.py",
+    "sha256": "bd00101b61cc3b0a7475f1c970d010bb3c0bc484c49a68521b9ff8b88dbd7990"
+  },
+  {
+    "archivo": "app/ruteo_marcos.py",
+    "sha256": "0c7c3a82f1fe64ccece3e35e74569f9f8975325521f0d54b413941ced4e8c883"
+  },
+  {
+    "archivo": "app/ruteo_vista.py",
+    "sha256": "3e3bad7f33aebcbcee7e66a7c7d6b03b4950c2d382c6a23b159e0e4d4979a86c"
+  },
+  {
+    "archivo": "app/services/__init__.py",
+    "sha256": "f19093f39bae1fd3bf906355b2032e1d182c905dd565b94cd83e20c63a7a41e0"
+  },
+  {
+    "archivo": "app/services/actualizar_dia_excel.py",
+    "sha256": "db6f95a34b6409c0001a8898126a91a2138d8c83c4f9174054758986f7d7fac8"
+  },
+  {
+    "archivo": "app/services/actualizar_operadores.py",
+    "sha256": "a59ebded6c65f5a4edc00f2f77325e2f8f25a9493254494775c29ba65431d9b9"
+  },
+  {
+    "archivo": "app/services/asignar_unidades.py",
+    "sha256": "e4ff90958e7d3b2fabbff35ab8ddc8c6f9e07900709cbbd6eff11940e5faf472"
+  },
+  {
+    "archivo": "app/services/auth.py",
+    "sha256": "6ffe9728838227e18553f9246f713994add90a106ccfce69c56ed7f97407ae8f"
+  },
+  {
+    "archivo": "app/services/avisos.py",
+    "sha256": "96349385d2cedf56bfb0f3a1fa08150aa3624368de37d5c9471e8eb27c55729f"
+  },
+  {
+    "archivo": "app/services/avisos_pool.py",
+    "sha256": "d9a16ed01e4872e3dcbffb746ea7fcd945e59de6fac1cdd7537c9f101cd7a15f"
+  },
+  {
+    "archivo": "app/services/cantidades_entrega.py",
+    "sha256": "0c0eae5f3bdd1d37ecf9c26ff18e9ff6aafca14aa287b5d9c92eee7885b2bccb"
+  },
+  {
+    "archivo": "app/services/captura_despacho_desco.py",
+    "sha256": "99db98e67b9fdc2301fe2efeac782bf0c4dc0397aa61697fe46c2236e6b17eab"
+  },
+  {
+    "archivo": "app/services/carga_proceso.py",
+    "sha256": "15ddfc913a50403b2654663ca520e50b1e024281451044bb435992d106ebc448"
+  },
+  {
+    "archivo": "app/services/catalogo.py",
+    "sha256": "a703feb4d7ecd343d101e127648f7e3fe2b0d47d9d5eaffd94795c986c3f8490"
+  },
+  {
+    "archivo": "app/services/consultas.py",
+    "sha256": "d5a705c6b55d11ab5958eb43c030c1334d1c797801456b73122449dad7a6ac3d"
+  },
+  {
+    "archivo": "app/services/correo_cambio.py",
+    "sha256": "b20184af657072b59c8e81ab654cf997b5cef14ffecd7f64827d0ffd0ed75341"
+  },
+  {
+    "archivo": "app/services/crear_ruteo.py",
+    "sha256": "3c3b226c832a08f224310f01d791541a73cfc3b80ccb2b2d9e8f79b63cc28ec5"
+  },
+  {
+    "archivo": "app/services/dashboard.py",
+    "sha256": "29c270fec66a1a54c2189a1987966592ad29e2e35815415a88a9dc5942ef4a20"
+  },
+  {
+    "archivo": "app/services/desco.py",
+    "sha256": "e391c4cfaeab8fd57ed1f9affe24f36d0c76eb11042b4e0f95ce81f5bba88f91"
+  },
+  {
+    "archivo": "app/services/desco_excel.py",
+    "sha256": "3ccda73694c6efdb779f0fb6dcf0baf2bcaa59cb48d87c7837e772a6e845b61b"
+  },
+  {
+    "archivo": "app/services/despacho.py",
+    "sha256": "4482ac5f9c23fadbcd97f5a4db6ac82c81eb43d9e05e886f49b95599cffffe41"
+  },
+  {
+    "archivo": "app/services/despacho_desco.py",
+    "sha256": "85eac973bf637c9b69ef636c7be2a25a5ee7a982b9b6a06b24bc25863c43a1ad"
+  },
+  {
+    "archivo": "app/services/despacho_mensual.py",
+    "sha256": "65ee0c18c8ed0559c7e76a2343f285534466d0270f8bcfd05a4e58d3d9cb5dc5"
+  },
+  {
+    "archivo": "app/services/dividir_ruta.py",
+    "sha256": "cfc52a736a765bea1511dbf5d03e6961821215994139dc8b6e8749ae25b081c3"
+  },
+  {
+    "archivo": "app/services/division_datos.py",
+    "sha256": "10654b680213f5b85da1a83271fb3f0740913376698a092c1bc281174c612e64"
+  },
+  {
+    "archivo": "app/services/documento_despacho.py",
+    "sha256": "127e5ad8748df4aecc881fedc82ebf6b9755e28a9bba548b1883dd1ba0e9cf8a"
+  },
+  {
+    "archivo": "app/services/documento_facturas.py",
+    "sha256": "92d64dbb4775e292f219b92819dd774ad93a9208e7256826c6b66a6d031b4a6a"
+  },
+  {
+    "archivo": "app/services/documento_full.py",
+    "sha256": "5b43b8c7b6087bcfcd079d59f53487d3ecc9446ccde89dad5c8eb73440bdbd9a"
+  },
+  {
+    "archivo": "app/services/documento_hubs.py",
+    "sha256": "2a393e549e41aa9291d26e5a1381126ccbc8431ad12b424334169848cc30db68"
+  },
+  {
+    "archivo": "app/services/documento_identidad.py",
+    "sha256": "967f5a554054acd7203f13159aa19e1e83fddb2b0d1d406e7c42324502120c14"
+  },
+  {
+    "archivo": "app/services/documento_pdf.py",
+    "sha256": "7464a768034b588d8258d0fdd084b5048203082abf712d9da1e46d7916c1c7a9"
+  },
+  {
+    "archivo": "app/services/documento_tabla.py",
+    "sha256": "f1ee6110cb3eda49aede390b701c802fbc5ecb4c323dc9d9ff7cfeff54c5b302"
+  },
+  {
+    "archivo": "app/services/documento_visibilidad.py",
+    "sha256": "690cd066ed7c4cba071fbf66d7bfbeaaf6c54590f79fc50ce18f638ca452a427"
+  },
+  {
+    "archivo": "app/services/documentos_cobertura.py",
+    "sha256": "f57d892d03ca26df35ec280ad06b282f1a07db0a82516d7dd8cdd2655eafe779"
+  },
+  {
+    "archivo": "app/services/documentos_lote.py",
+    "sha256": "b497960d8b778f46a323480872bfcd71eea6ab122a873fcc562219a436465f1f"
+  },
+  {
+    "archivo": "app/services/documentos_pendientes.py",
+    "sha256": "048f963fb39d46243367d6bb27d704f8d1564b47bf39175bdcad7264c71fbb87"
+  },
+  {
+    "archivo": "app/services/errores.py",
+    "sha256": "572e4307b523a94faf8ee75a3130a530fc7056c9eabaf9858aa97c08faff7859"
+  },
+  {
+    "archivo": "app/services/importar.py",
+    "sha256": "8b23560c0f8b680e6dd3c4dc494574adfd94512b83bbd9ca13e2b5a22f6887e1"
+  },
+  {
+    "archivo": "app/services/ipmail.py",
+    "sha256": "fbbd8987a0e418710d3b0d38f4f5a45f2d58e25953e88a01a1bf901f3df45904"
+  },
+  {
+    "archivo": "app/services/ipmail_parser.py",
+    "sha256": "d5d410d3361028916bbf4d9b644bc81373fe860e084d1c87cd18f1ef8a39ebad"
+  },
+  {
+    "archivo": "app/services/migracion_jerarquia.py",
+    "sha256": "c7f89fd364c58974c232e7c4294d7f8fc7f10d934b376348715db3bbf2757a4d"
+  },
+  {
+    "archivo": "app/services/notas.py",
+    "sha256": "fb72634b71a6568664f74eaa2cc7c16be1b0856604c6c2dd42140e659487ebd5"
+  },
+  {
+    "archivo": "app/services/operadores.py",
+    "sha256": "cb1525ae6ee98e3e3948eeeb72511ffc0a9616cbb1ae81c1cc1e045189b4f11b"
+  },
+  {
+    "archivo": "app/services/paquetes_permisos.py",
+    "sha256": "1781e8ae10307036df04302794c1022b0f4ea94ac779c9b42bced80fd7b322ad"
+  },
+  {
+    "archivo": "app/services/password_usuario.py",
+    "sha256": "710040462277977ec16ebae54908528629fefd5ae65a4e6cb54be4e438838479"
+  },
+  {
+    "archivo": "app/services/perfil_usuario.py",
+    "sha256": "f634512c046a59cf0b0cf19a8eaaf24e98b90664279bc3c878b84ab219b4454a"
+  },
+  {
+    "archivo": "app/services/permisos.py",
+    "sha256": "7704e482a86b77b74b5ca6adafdc25a180e2a628946222b0098298ae1e3a03cf"
+  },
+  {
+    "archivo": "app/services/pool_real.py",
+    "sha256": "dab904231af690549e74bb722732d3e3edfc285644847bd60b6c34f728e062aa"
+  },
+  {
+    "archivo": "app/services/reacomodo.py",
+    "sha256": "49bab3035e640127d0f515463e770a9bae9a6a49c4848056f3d26d7327d4ccb3"
+  },
+  {
+    "archivo": "app/services/recuperacion.py",
+    "sha256": "0f7e10e8194110aebbbb4788c2c73076051193c914092b3118787ddd49627e86"
+  },
+  {
+    "archivo": "app/services/reglas.py",
+    "sha256": "390c50950904c783875fe7b0656985ef4feefbdc747cc0050d6872eeff1ba756"
+  },
+  {
+    "archivo": "app/services/roles.py",
+    "sha256": "c0769d9ae09f04d9a1c673eab21618d84f9645ac0217bb4bfbb9b2eb5ce7b542"
+  },
+  {
+    "archivo": "app/services/ruteo.py",
+    "sha256": "aeeda4568933be189dc94f2c951e3dadd93ade93f23d43e9541e2e28fe488d49"
+  },
+  {
+    "archivo": "app/services/seguridad_vista.py",
+    "sha256": "fc4a461b191f52b979de02cefaa4385b2eaf03ec5716cdf6d7614a95fae82665"
+  },
+  {
+    "archivo": "app/services/shortrec.py",
+    "sha256": "d72dc0144cf77fd5007f972ba52b98ef1e2c106f3bb488f756950aab15fdb90e"
+  },
+  {
+    "archivo": "app/services/tarimas_ruta.py",
+    "sha256": "e00cdcd5d79c9443c4b951c0fc52495776a2e7e0aed580d0d7056ea4f4eb9ea0"
+  },
+  {
+    "archivo": "app/services/transferencia.py",
+    "sha256": "9982a1019f22f68eefd721f8a8fd6bb188f72fc32ffa87d25fae370bcfd92fd4"
+  },
+  {
+    "archivo": "app/services/transferencia_notas.py",
+    "sha256": "d2c8b4fa4099ba5cba8017b10e0bf116e2f44f61bd2257b22d08fb9cd75b2466"
+  },
+  {
+    "archivo": "app/services/transferencia_parcial.py",
+    "sha256": "aceaae373fe6210fd49ed4ea154ceab53e7c7873cde3fee15649ea4916a0ec82"
+  },
+  {
+    "archivo": "app/services/ventanas.py",
+    "sha256": "de4fc0a867d9cd437c31fec67116c693beca1043b7e4776a0c636e7fb805ba17"
+  },
+  {
+    "archivo": "app/services/visibilidad.py",
+    "sha256": "0af99a4089337900ad74bba45c78064218cdf30007b0a650d95b0cba10fe71c5"
+  },
+  {
+    "archivo": "app/services/visibilidad_cambios.py",
+    "sha256": "7597ab49b8d84e8e6476dd73c9ef2b96020056e360d20753ebfe7c203f0bce5f"
+  },
+  {
+    "archivo": "app/services/visibilidad_ocr.py",
+    "sha256": "51dc7aa68ddb7dce804f4a5676c141f52080eecea6092cb8ebaa1264b738759b"
+  },
+  {
+    "archivo": "app/services/visibilidad_tabla.py",
+    "sha256": "8b9c90a92aa2158fc4e84d7c1db7be26659410029ce02712a3b4e8c784daeeb6"
+  },
+  {
+    "archivo": "app/servicio.py",
+    "sha256": "a9f17b4807219460fc7e290adb3455fb270692228dcb2e9486c9a298720f8f3c"
+  },
+  {
+    "archivo": "app/static/apariencia.css",
+    "sha256": "cf6a3c8e02a48e85d04340a902b0ad188d2b7d3365f1b73f8e20b93fedf59a29"
+  },
+  {
+    "archivo": "app/static/apariencia.js",
+    "sha256": "71bc2e35082eed17000edc54c9d5d1d5c09f39395a8d72f03b283f7881fb5caf"
+  },
+  {
+    "archivo": "app/static/asignar-unidades.css",
+    "sha256": "339e61d9fb145eab81af2aaf6de85b3a60dbad9c7ec33d143f50757058c50081"
+  },
+  {
+    "archivo": "app/static/asignar-unidades.js",
+    "sha256": "b7b317dccb01baaa3f0a97d5510975aedfb2d7247f842b0c29e6746b0280eafa"
+  },
+  {
+    "archivo": "app/static/avisos.css",
+    "sha256": "0fe5d18313e7b8f9c04bb4b0dfa92f0c0568cada2b71dd93d5eeb18c402c3383"
+  },
+  {
+    "archivo": "app/static/avisos.js",
+    "sha256": "1b9a6f33653d0488a9a7a932c7e77ce11d84466cdf22e8e963d6340331d59a5a"
+  },
+  {
+    "archivo": "app/static/ayuda.css",
+    "sha256": "30701e14ba6d3b007461a4ea1ebdec75dc3104f214218169fd50c7c1a61bc992"
+  },
+  {
+    "archivo": "app/static/banderas.js",
+    "sha256": "b0c751b9b52c8d29a3adccde23220fdc5233ea08ac73cd1486104bbd08259fb3"
+  },
+  {
+    "archivo": "app/static/bitacora.js",
+    "sha256": "bfae72de8176c7165ca8f30b7251db3828d3d6a974917a327997e29a95752245"
+  },
+  {
+    "archivo": "app/static/carga-archivos.css",
+    "sha256": "f99770c3252053198c06b74674fb83abf1047210b8ae95854daba1cb10588a56"
+  },
+  {
+    "archivo": "app/static/carga-archivos.js",
+    "sha256": "99a6711f68f0e1004dbd84eb4cc69ca661d9ade1014ff76473578f70b7486569"
+  },
+  {
+    "archivo": "app/static/carga-despacho.css",
+    "sha256": "d588c4882416f5e1c063c0ec68e52ba338ee179bb1bda021772fd8cf0cd0714a"
+  },
+  {
+    "archivo": "app/static/carga-despacho.js",
+    "sha256": "9066c7100283892fe0226f919a426d5d8bad6528037da57471eb4cae9cd51944"
+  },
+  {
+    "archivo": "app/static/columnas.js",
+    "sha256": "8d363871ef4e2f90544f0b77c1a518c3e167c103665d32f1833b00f5ea8637ef"
+  },
+  {
+    "archivo": "app/static/controles-ui.css",
+    "sha256": "203d82a676c7dfe10d0b7bcb7f60b6d35e1808677f051341de03dfa459ea724f"
+  },
+  {
+    "archivo": "app/static/controles-ui.js",
+    "sha256": "2dafdd777fc27bfd47aa972731d4d38b8faa26b00ed0d3df42b0e41698e2317b"
+  },
+  {
+    "archivo": "app/static/correo.css",
+    "sha256": "4a58da14f9125619d470cff052167852aebccda5e5e93d63767c425a1eb1b580"
+  },
+  {
+    "archivo": "app/static/dashboard.css",
+    "sha256": "08eee66ebbebf5b20a801c7799068685917659e9335bc6c19ebb41287f122d7b"
+  },
+  {
+    "archivo": "app/static/dashboard.js",
+    "sha256": "6e7640e40d1690e7daf0588be24e289c4977c36cb23d2f9778cc84bea6612ea5"
+  },
+  {
+    "archivo": "app/static/despacho.css",
+    "sha256": "8481ed1b62e1559f7ade454287bbadfa2ebecc836a97130681bf40b6040f175c"
+  },
+  {
+    "archivo": "app/static/despacho.js",
+    "sha256": "f7b0f17392e29cfab6cdc33d53fdc792f04314546523f907f42c04a904f877a4"
+  },
+  {
+    "archivo": "app/static/dividir-ruta.css",
+    "sha256": "dbaf1c86f693527516fe5957084ac9e92157ef693a61ddf107bc561bd9d9a8bb"
+  },
+  {
+    "archivo": "app/static/dividir-ruta.js",
+    "sha256": "7035ae4d8deaafa4b866138e22a93ec9ffea9efcca675656194122fec269a530"
+  },
+  {
+    "archivo": "app/static/documentos-cobertura.js",
+    "sha256": "7e1da4cd26ec840f14bd9f265257ea5e228f8914a1335b93e03ede53a49a4360"
+  },
+  {
+    "archivo": "app/static/documentos-pendientes.css",
+    "sha256": "13fc6f9ca6a1855d7ffe40a099a136bedb5c40026d7895f4d40bed971e3adf3a"
+  },
+  {
+    "archivo": "app/static/documentos-pendientes.js",
+    "sha256": "3b080bd3cc90c2ac3756bdf3ba5f5e6d2371a9eb9f45a5d75ef47d8ecac83009"
+  },
+  {
+    "archivo": "app/static/edicion-estable.js",
+    "sha256": "d7e198008d06e2a309c938300edd69c8fa1886788b2124880eec3b2fc6c67452"
+  },
+  {
+    "archivo": "app/static/estatus-compacto.css",
+    "sha256": "b79a11e239f8db3672d55bc2a78234296f15f6836cb8e826fbbcccc7886be364"
+  },
+  {
+    "archivo": "app/static/estatus.css",
+    "sha256": "2cbdd87d7c4a90cb6c31744c5706571f5c7f39dd8065b19981c1986707c862c1"
+  },
+  {
+    "archivo": "app/static/estatus.js",
+    "sha256": "2edc672992284eed794ebb53301eb88c5307295c7a761b6497d929e64cfdd5f2"
+  },
+  {
+    "archivo": "app/static/htmx.min.js",
+    "sha256": "e209dda5c8235479f3166defc7750e1dbcd5a5c1808b7792fc2e6733768fb447"
+  },
+  {
+    "archivo": "app/static/ipmail.css",
+    "sha256": "adfaccc74182b0484a9af2e376d23fc7057e79909e0c2bfa4b0202944c85d090"
+  },
+  {
+    "archivo": "app/static/navegacion-tablas.css",
+    "sha256": "9ac24e59881f08605ce0e238b25ea9652ce25d3fab7ab833adae70bf2a9a05fa"
+  },
+  {
+    "archivo": "app/static/navegacion-tablas.js",
+    "sha256": "921575dcc584f418509041b1906755b016c92be52e0b492e4d04d39eaceaa9dc"
+  },
+  {
+    "archivo": "app/static/operaciones.css",
+    "sha256": "b02971f134ba0a8c67fb14f1a01218b5ddcb562180cb003489b0065d09e8bde4"
+  },
+  {
+    "archivo": "app/static/operaciones.js",
+    "sha256": "8c6bd99c8304615f6f5d4b923dcafc26190e1095f39ea28fe899b0e1d872f34f"
+  },
+  {
+    "archivo": "app/static/reacomodo.css",
+    "sha256": "3577621330254552cbb4e9aa665dee6a00a0a38480d3f6e374971ce5ee96386d"
+  },
+  {
+    "archivo": "app/static/reacomodo.js",
+    "sha256": "50dfb950341ee5830e081d8ab55bd0a507e57bb25a8c048d2800cb3ff2085d93"
+  },
+  {
+    "archivo": "app/static/ruteo.css",
+    "sha256": "be721ad220fb8e84938bf938d00f80e0bcf20054cb2cf4398c40e3ec102212f5"
+  },
+  {
+    "archivo": "app/static/ruteo.js",
+    "sha256": "b57fec719e591cf5a1e0635f17168888abbad853ca4b8d21b3dac923bd92e437"
+  },
+  {
+    "archivo": "app/static/seguridad.css",
+    "sha256": "bf8b0cff341e13f0b16a85c4a1c275318c238ec0bd85936e62ebae29202bd09f"
+  },
+  {
+    "archivo": "app/static/seguridad.js",
+    "sha256": "d2ada839883a8442396d670e71f4630a495ff5dfd7173218ec28fc853f8cdc27"
+  },
+  {
+    "archivo": "app/static/tailwind.js",
+    "sha256": "176e894661aa9cdc9a5cba6c720044cbbf7b8bd80d1c9a142a7c24b1b6c50d15"
+  },
+  {
+    "archivo": "app/static/tema-inicial.js",
+    "sha256": "b8365b76498f7cd24cadc09b4036aa334e729d0410d76eb86ee1c5927f02367f"
+  },
+  {
+    "archivo": "app/static/tema-oscuro.css",
+    "sha256": "f914d42ca9011cd99498fb47aa882e7fe7ef85f116d2a53ed981cdcbe88ec8d6"
+  },
+  {
+    "archivo": "app/static/transferencia.css",
+    "sha256": "d60df1b45657de91f0722721abe1ff64e128ca40ba8a6e013bd18a67d778002b"
+  },
+  {
+    "archivo": "app/static/transferencia.js",
+    "sha256": "59439313687db60c05b5cc7219c62eb33314c4743e1e4a70b7691c99c4edaece"
+  },
+  {
+    "archivo": "app/static/utilidades.css",
+    "sha256": "733f2344d018583e1da028720adbd2fe51a1d4c4f4038455790324354b6632e6"
+  },
+  {
+    "archivo": "app/static/vistas-compactas.css",
+    "sha256": "477fa48602f825ca21adca8b563b99dc53839ecd65dc94ea189cc4d468ed59d2"
+  },
+  {
+    "archivo": "app/views/__init__.py",
+    "sha256": "b9156313ed6c75b7e9274b432d175cc2b22792b78dd162677aa951282b467177"
+  },
+  {
+    "archivo": "app/views/desco.py",
+    "sha256": "38c01ef88308cd6674adf4b3ace547d9fdbbf8be85ffd505a0a9dd442dccfbe2"
+  },
+  {
+    "archivo": "app/views/despacho.py",
+    "sha256": "ed627e6c8fed38c81de2852ce8458d67e3a2bdb456897c7485f5d0b2b3e27461"
+  },
+  {
+    "archivo": "app/views/dividir_ruta.py",
+    "sha256": "e836127ffb03ddac3037eb1a899ed7f3536654cc5cafec7ddc6f3d5c241a503d"
+  },
+  {
+    "archivo": "app/views/excel_despacho.py",
+    "sha256": "8328ef83ad866590827307547a1f7f372fd388a843fd85f37f593b4e5490a45b"
+  },
+  {
+    "archivo": "app/views/excel_estatus.py",
+    "sha256": "4e782baafec79854e5079f43d13f1089b516939c97943fae5bd2c7bd0cb4d411"
+  },
+  {
+    "archivo": "app/views/excel_estatus_completo.py",
+    "sha256": "d08090d99578794bb7e6e8c57e0289fdb1e3fb95797218723f1998f0bdbb6047"
+  },
+  {
+    "archivo": "app/views/excel_estatus_formato.py",
+    "sha256": "82773898ffe5c833ef4a349ad53090b5324eda04d91154ce9376c22b5bad3aeb"
+  },
+  {
+    "archivo": "app/views/excel_estatus_ligero.py",
+    "sha256": "f5adee84c4f1c80a3e0cd33934d0ea49b2d7906ce5638a6147b8dc8821a40054"
+  },
+  {
+    "archivo": "app/views/excel_ruteo.py",
+    "sha256": "9589cde1a57cd09638f84f2ee3bbdfcd39d90f0d07f01589d2cee5583dbcb7c5"
+  },
+  {
+    "archivo": "app/views/excel_ruteo_formato.py",
+    "sha256": "756ff8a90dc910582deb8c7b210f643921cbd58ae533a28518cce7f69fb95fe3"
+  },
+  {
+    "archivo": "app/views/marcos.py",
+    "sha256": "c0229b89a6575fc49c3fdc71518309179c535e3bbc224aee1d7d12cd5b061688"
+  },
+  {
+    "archivo": "app/views/rendering.py",
+    "sha256": "332c574e9820ebc59a1b93a0356e4488b9b7ac21ad9bedce295d348e04d8a1ca"
+  },
+  {
+    "archivo": "app/views/ruteo.py",
+    "sha256": "c1970be09e208d2d9517dccaa3621a1b49403aa0c10df322286136d3697c0747"
+  },
+  {
+    "archivo": "app/views/templates/_acciones_encabezado_ruta.html",
+    "sha256": "7969fd1605ef6a0ccbaf83593081cef343789da90ecb4aa81f148620b6879287"
+  },
+  {
+    "archivo": "app/views/templates/_asignar_unidades.html",
+    "sha256": "5787e667ea9c0d7304e128aefbc77aca9c5b165e92c29b32504467b1e38155c2"
+  },
+  {
+    "archivo": "app/views/templates/_aviso.html",
+    "sha256": "71caf57ecccac1ee5ca09056bb90281d723961adb4941ca4dbc33255ed270447"
+  },
+  {
+    "archivo": "app/views/templates/_avisos_globales.html",
+    "sha256": "fa9cda8c745b820e2600658ecaa3f7c0f0318cd643cb6ee471df8768d83b834e"
+  },
+  {
+    "archivo": "app/views/templates/_ayuda.html",
+    "sha256": "0061d2ccc780412f7a9593c73a22591f767f7968a3d9525ec0d8363d7e70f794"
+  },
+  {
+    "archivo": "app/views/templates/_ayuda_administracion.html",
+    "sha256": "03741cb16128708ab0cb85bd13c84b9504bb13b8b0fc0ddcc6c0221a14eda746"
+  },
+  {
+    "archivo": "app/views/templates/_ayuda_dashboard.html",
+    "sha256": "1d81fa953fd884f798d893e9b9dd860bbcae2a3197feedd7224c22eba834984d"
+  },
+  {
+    "archivo": "app/views/templates/_ayuda_despacho.html",
+    "sha256": "590d055eec757c867a81719656037f75161d4162f3ee652da990f2df87b46726"
+  },
+  {
+    "archivo": "app/views/templates/_ayuda_estatus.html",
+    "sha256": "9b5d6c54b0f8abc8abe1f803827216e5bbf745a181502eb3e734ec0b50f5eeb7"
+  },
+  {
+    "archivo": "app/views/templates/_ayuda_pdf_contenido.html",
+    "sha256": "a828659a869e444b1f41587e6e343697ce2c7d6654776501a9ba1f7c3765fd5b"
+  },
+  {
+    "archivo": "app/views/templates/_ayuda_ruteo.html",
+    "sha256": "d4aadc9ebf7ba83ac57f35b85e29396a892a932ae89ee2535f67c8d843d7f2c2"
+  },
+  {
+    "archivo": "app/views/templates/_carga_despacho_modal.html",
+    "sha256": "70af280bdd81740d8536dc4d5c63fae7ded1913367cd053d43a80b3641307dab"
+  },
+  {
+    "archivo": "app/views/templates/_carga_documento.html",
+    "sha256": "7aecc01248598393c33cdb67322307b655806a408c5f586036aac9290196d68e"
+  },
+  {
+    "archivo": "app/views/templates/_carga_fragmento_base.html",
+    "sha256": "aeb7610ecc5922e0486d9381a69d766d3dda5de8449c0270f0ad31ba25f7d157"
+  },
+  {
+    "archivo": "app/views/templates/_carga_ipmail.html",
+    "sha256": "4fbcc5b0ed73b29dba8937126a637b063ef2631b38a39af948d8aca274683c4d"
+  },
+  {
+    "archivo": "app/views/templates/_carga_visibilidad.html",
+    "sha256": "1656dc3b119d9cc7934009ec42491b9532899fc18844d2a40cca2b5d84a439a1"
+  },
+  {
+    "archivo": "app/views/templates/_catalogo_operadores.html",
+    "sha256": "20f8893e00bda83857d0df8b1bc273391605ce7723c4406ae7ba73c3680b8611"
+  },
+  {
+    "archivo": "app/views/templates/_catalogo_pool_real.html",
+    "sha256": "ed140eece35292c28ddccb81c7a475516db071b6010e17ae527784b0ead0d714"
+  },
+  {
+    "archivo": "app/views/templates/_catalogo_roles.html",
+    "sha256": "2de15e12f18c48aee7d3f265c4aa400cfbc93126b60d2ff1609b5ebceb50914e"
+  },
+  {
+    "archivo": "app/views/templates/_columnas.html",
+    "sha256": "256c4e28704c926e22e406bcccd41c53491f2da6e63b57a063d71c1ec10a2900"
+  },
+  {
+    "archivo": "app/views/templates/_dashboard_caseta.html",
+    "sha256": "d30117ff7af498a3a8da29cf0eb89afddc5b0650bf85b96c98e765ee3c1ba13a"
+  },
+  {
+    "archivo": "app/views/templates/_dashboard_permisos.html",
+    "sha256": "c6cc941d5340e0da25f8c39cfebadd7f67ddb8b4b40c6378d671018e65e5ef30"
+  },
+  {
+    "archivo": "app/views/templates/_desco.html",
+    "sha256": "0ed9e70e17151f876a68ae1349a67a97622c2c017685f38b6ded68116f7cec19"
+  },
+  {
+    "archivo": "app/views/templates/_dividir_ruta.html",
+    "sha256": "1d2dc5a9cd89b02dd6828c5d81370a114d73d6427e3072c99bd022aa16c1b9e6"
+  },
+  {
+    "archivo": "app/views/templates/_documentos_pendientes.html",
+    "sha256": "135bfca4677ad8dbc0581f05b8616a3ea080087ca622a8ae3403ac1c11c1cb40"
+  },
+  {
+    "archivo": "app/views/templates/_encabezado_ruta.html",
+    "sha256": "28de45a00df79268416cd990e852e6f9f2ca1661c734fc9da83e48900c8336b1"
+  },
+  {
+    "archivo": "app/views/templates/_exportar_estatus.html",
+    "sha256": "2875c1105ffd3308480f78d3d89b74c7c6c158d40e2ff7fb8a687d8a39a3b79b"
+  },
+  {
+    "archivo": "app/views/templates/_fila_estatus.html",
+    "sha256": "3f60d9f7664436928fc5beca8bd964b462d4bb82b43da95bb955562c1efa6957"
+  },
+  {
+    "archivo": "app/views/templates/_filas_despacho.html",
+    "sha256": "d761ab2341bdde98bef13cb8181487722ec1b660bdc90edd2d0557252dfca0a9"
+  },
+  {
+    "archivo": "app/views/templates/_iconos_ruteo.html",
+    "sha256": "8d882d32f4d5753f9ffd1c442ccbe8a6a72338ab83d876b688fd0bcb0385e47d"
+  },
+  {
+    "archivo": "app/views/templates/_macros.html",
+    "sha256": "bdeebb66a053b71c404c2d00cbdfdcd172c32fa8e80500dbbecb6c412018deea"
+  },
+  {
+    "archivo": "app/views/templates/_menu_desco.html",
+    "sha256": "2eaaaee490d85bce375e890c44b37da8dda6066783916a210d270c6b859ddc3c"
+  },
+  {
+    "archivo": "app/views/templates/_navegacion_operaciones.html",
+    "sha256": "458a3175797b33af58fc1d58ab28c2461442c1833995875c95e83b36e4a81e91"
+  },
+  {
+    "archivo": "app/views/templates/_notas_ruta.html",
+    "sha256": "3dd2d7f76e75eff03ccf2efaededf9424ae32f5c49da22cc94133e5d86948915"
+  },
+  {
+    "archivo": "app/views/templates/_reacomodo.html",
+    "sha256": "14e96267bc57eee15b36fc3b4153a845ef69e622bbc1786526cc9e9458eedcd9"
+  },
+  {
+    "archivo": "app/views/templates/_resumen.html",
+    "sha256": "70b88b07b1ebcedc00c6a3dad79d302169d6d9e172bcfa206b9bc8bc486b2bb4"
+  },
+  {
+    "archivo": "app/views/templates/_ruta_ruteo.html",
+    "sha256": "d18d0eb406521d854f48cefa1b5cfc4fd89a6279f88b5e7c2463c8a2278925ab"
+  },
+  {
+    "archivo": "app/views/templates/_seguridad_macros.html",
+    "sha256": "3727b84642ab008eb2edf1014f8600a237d6d928f21b0a1f528e179126363260"
+  },
+  {
+    "archivo": "app/views/templates/_seguridad_permisos.html",
+    "sha256": "6b8309bdd16d0fbdfcc632b785bafcdb4c98746e4978f69adafd91e99e355235"
+  },
+  {
+    "archivo": "app/views/templates/_seguridad_roles.html",
+    "sha256": "ee8d18bcc35b288c83fc27da1d055033390c044c18f46733bddd245fd0ac344b"
+  },
+  {
+    "archivo": "app/views/templates/_seguridad_usuarios.html",
+    "sha256": "63a60e10b550ccfdef02a0dfbc6dd2a79094494d8c14dfe8c365ca02c388af6f"
+  },
+  {
+    "archivo": "app/views/templates/_tabla_correo_ruta.html",
+    "sha256": "8a027a57a266906992a2ec99eef414c2261fced9f6cc9dc7a1f8a17f64ab16fa"
+  },
+  {
+    "archivo": "app/views/templates/_tabla_estatus.html",
+    "sha256": "b8a04fbd4f43257a6d8796cbeb5e96cf108ea21703aa4b101bee13f8bba00585"
+  },
+  {
+    "archivo": "app/views/templates/_tabla_ruteo.html",
+    "sha256": "1c8ae2c8abd5c7233550b888b98c7d8e30568eba81b8597c1f56453d89845b7d"
+  },
+  {
+    "archivo": "app/views/templates/_transferencia.html",
+    "sha256": "4c87b1a00a6b7df3b8aa299b82c838fff2962344e4afee31aa0255b08fae3f3f"
+  },
+  {
+    "archivo": "app/views/templates/administracion.html",
+    "sha256": "5e6a8eb4589070503d83342cf448089a72f74f96be8b996223657a65a765ade6"
+  },
+  {
+    "archivo": "app/views/templates/base.html",
+    "sha256": "96c5cb60d42096ffea81ac4db45b615f478357465dcea1918ef800ced8e05e6f"
+  },
+  {
+    "archivo": "app/views/templates/bitacora.html",
+    "sha256": "e27ff5fa0529c9852d082e714c52e3e19942c5bc710a8e4faec9f879adb0a34b"
+  },
+  {
+    "archivo": "app/views/templates/bitacora_cambios.html",
+    "sha256": "f58d562529e8bd95ce40045cfb746f43bd33808f211324cae740c617614c6903"
+  },
+  {
+    "archivo": "app/views/templates/cambiar_password.html",
+    "sha256": "7598ecf6fc106c44d884d02217e346b0bff39b35352f7e78878a0793c294db4d"
+  },
+  {
+    "archivo": "app/views/templates/carga_proceso.html",
+    "sha256": "b5bfd7f9583990da0cda0fe1974f0809e6aa1de89c4e331a701361495860de6a"
+  },
+  {
+    "archivo": "app/views/templates/cargar.html",
+    "sha256": "0e31dd4e229f118645398084063b347b300e97a332e39e4b87269dc394419b94"
+  },
+  {
+    "archivo": "app/views/templates/correo_cambio.html",
+    "sha256": "c86bb6cc493e876fba9dcc0aec625c8874796924976e64b96526d51083d3e53d"
+  },
+  {
+    "archivo": "app/views/templates/crear_ruteo.html",
+    "sha256": "4e71626d7149c8d2fd070d0d9e411446190dd3911167cad3b8a78a6cf19084d4"
+  },
+  {
+    "archivo": "app/views/templates/dashboard.html",
+    "sha256": "d65f2eb335336f084f87e73cd2e4d6883a87a13c206c6f7f689c5a76fb1e84ef"
+  },
+  {
+    "archivo": "app/views/templates/despacho.html",
+    "sha256": "413419c0bde4c0053c3876b0ea182e373a2c418e50ee4738d4c211d04cb36782"
+  },
+  {
+    "archivo": "app/views/templates/documento_despacho.html",
+    "sha256": "803f67939955a66dd76bab76a4b333e909eb0ac32fcdcaf48933031e7f251208"
+  },
+  {
+    "archivo": "app/views/templates/entrar.html",
+    "sha256": "de02b6e7c65a7831ba067753cd966ede229ed68b71ec88101f4bee10d265650f"
+  },
+  {
+    "archivo": "app/views/templates/error.html",
+    "sha256": "f6b7b998e58c93896a06b88b4b3c074bb44a26324a5d21f41b1a8936539849ba"
+  },
+  {
+    "archivo": "app/views/templates/estatus.html",
+    "sha256": "157569ff1d70e60f6fa364ba71d4421163421915a5e4f49869d485f51a36a451"
+  },
+  {
+    "archivo": "app/views/templates/ipmail.html",
+    "sha256": "a8839f28e1c9b51825c6aa9049221e0c3fbaf918a757a1d15f44078c2a32a9d6"
+  },
+  {
+    "archivo": "app/views/templates/recuperacion.html",
+    "sha256": "3b01e52114e4cdfb5193683318460e283d08749af646b9422533a9990b491886"
+  },
+  {
+    "archivo": "app/views/templates/ruteo.html",
+    "sha256": "374a17d89ac0d3ec61ed5f922511e37986c3668bebb01f3da24bb17c6a2ed121"
+  },
+  {
+    "archivo": "app/views/templates/sin_acceso.html",
+    "sha256": "d29311507d5a15ac20a6b4de0df308412f037925c7a04a7848ccbda446c646ce"
+  },
+  {
+    "archivo": "app/views/templates/visibilidad_ruteo.html",
+    "sha256": "5367d376f766e626e8002794c65d1b9b07f9b40f59c937a795dcec8d6a5b4b3b"
+  },
+  {
+    "archivo": "CREAR_USUARIO.bat",
+    "sha256": "56924fc4c9841c57783004b5c1240905d0c9d2f7addf4a53d363a309c45b47ff"
+  },
+  {
+    "archivo": "deploy/ENDURECIMIENTO.md",
+    "sha256": "6419814d6287ddb11c74cdd582ffa8f84ed21cb937732e9a60e78c2ce75302a6"
+  },
+  {
+    "archivo": "deploy/iniciar.sh",
+    "sha256": "89b200df58b9d0167d0e7735ae19a94b467437209d45e997fc95ca861f81dbae"
+  },
+  {
+    "archivo": "deploy/PRUEBAS_EN_LINEA.md",
+    "sha256": "c8d97c453ff80731974aafbcf268c9183d4a0a87dbd3a3dfbe4e660a46e0dfe0"
+  },
+  {
+    "archivo": "deploy/REVISION_FLUIDEZ.md",
+    "sha256": "2cbf0dc55a6d411cb01e3e83f51acdbcfcf89a1db25826c9ae855465e856be83"
+  },
+  {
+    "archivo": "Dockerfile",
+    "sha256": "74a1a1a22f275e235a44e8311de8f1972ec341c37966829333eed5153b349aa1"
+  },
+  {
+    "archivo": "GESTION_USUARIOS.md",
+    "sha256": "d9a5c67eed66602c74717f90af06397aa5bd8301d1677b4b70603ca738f910d2"
+  },
+  {
+    "archivo": "MAPA_ACCIONES.md",
+    "sha256": "29b17ba30d163c22bcb412c5fc219fa5c240f8c68dfe2bf3be57dbde48c26fa6"
+  },
+  {
+    "archivo": "pyproject.toml",
+    "sha256": "f730759a2deea9af2a04b60c78827b4e0a8d494c4250c0eacb29be50db61c10c"
+  },
+  {
+    "archivo": "RECUPERACION_CORREO_PENDIENTE.md",
+    "sha256": "0d8fb8418526e49ca4d77544349ac63e643ebf380c6e25b75c3198bc0341c858"
+  },
+  {
+    "archivo": "ruteo_sync/__init__.py",
+    "sha256": "87b5dad63723f016f205cc2f11607e33877d38f1b1d7af30061e8d44b9920644"
+  },
+  {
+    "archivo": "ruteo_sync/__main__.py",
+    "sha256": "4b1afbca74a10abc3cff7b4e5a11b558bf619e45b89709faf9225a474a2a250f"
+  },
+  {
+    "archivo": "ruteo_sync/catalogs.py",
+    "sha256": "fae863abf60464ad0720f50deab149d680c55e6c01f42a2e11518fdf2862a060"
+  },
+  {
+    "archivo": "ruteo_sync/cli.py",
+    "sha256": "90028b1622973be2ce888d1f9f9e804a3d4d7f6d42185fd39667899be6e7eafa"
+  },
+  {
+    "archivo": "ruteo_sync/config.py",
+    "sha256": "06ec1c2ca13101fb360787fa3095218cd2daff2700b3d9ca25e5cb2a93eb0d1f"
+  },
+  {
+    "archivo": "ruteo_sync/desco.py",
+    "sha256": "d0c6119e4b42796a1910c7b4e03e8913982bbe465e7c18a6add2339627af5866"
+  },
+  {
+    "archivo": "ruteo_sync/despacho_builder.py",
+    "sha256": "bd85b560072f9be1751d1f2451aad608e57ab0893fd61ed6b1c33546a3b552db"
+  },
+  {
+    "archivo": "ruteo_sync/excel_io.py",
+    "sha256": "20d0f4decf5dbd4e5bdc22a052892378ba38473c1fcb66e2ba12a38cf15630db"
+  },
+  {
+    "archivo": "ruteo_sync/fechas.py",
+    "sha256": "3fd2e33c6b0ab2f729c0586042318c5a7c6016bbba489e8f093efbe4ac6bc443"
+  },
+  {
+    "archivo": "ruteo_sync/models.py",
+    "sha256": "c7ec3b29ab9ae9b1800d54678307292d18e139f784f11c8625f2278fea791920"
+  },
+  {
+    "archivo": "ruteo_sync/notas.py",
+    "sha256": "3731879e8a827b621a3713dc8ff38e81ccf8198ab5c4fdb1c22880f38ed0ca1f"
+  },
+  {
+    "archivo": "ruteo_sync/plan.py",
+    "sha256": "d03b96ac72a872e04b8d2f25deb57661eb213a1befd8c84ca432e0ca06f1ad55"
+  },
+  {
+    "archivo": "ruteo_sync/ruteo_parser.py",
+    "sha256": "200252607b1f2344db9526e8dcecacd10d0f5a50dedaaad83eb34e8c2b86ecb5"
+  },
+  {
+    "archivo": "ruteo_sync/status_builder.py",
+    "sha256": "8232b3fdf12090cab34befd17251400d774090cd2dd551f35f3a35fa427edaa1"
+  },
+  {
+    "archivo": "ruteo_sync/sync.py",
+    "sha256": "2f53a0434a6d67741a6f4ee95def8c00ebc671cdc807948be7661bad9028597f"
+  },
+  {
+    "archivo": "ruteo_sync/text.py",
+    "sha256": "62811aec2ffc673f1728209b67526cc19c6717dce1aeb92a24bc1c29c6a2f384"
+  },
+  {
+    "archivo": "SEGURIDAD_USUARIOS.md",
+    "sha256": "c0ff1377db074bf18bc79dea0eaf1cc431361e76cff54a1028f6c71b3c9d4de0"
+  },
+  {
+    "archivo": "tests/webapp/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "tests/webapp/cuentas_ficticias.py",
+    "sha256": "f31f4bed69836a85c6dc9e86c3cd777a2cccf835c4dc3552f678bc9af1b48616"
+  },
+  {
+    "archivo": "tests/webapp/test_catalogo_roles.py",
+    "sha256": "a8872c178cbdd24a23f4a7dcb57213c78ad629471b37c1a65cf37630b05b6c6d"
+  },
+  {
+    "archivo": "tests/webapp/test_consultas_eficientes.py",
+    "sha256": "2795bd41e684d763fbe1099fbe52c52053f542d90c6d0d983d8eb95ec1a281f4"
+  },
+  {
+    "archivo": "tests/webapp/test_endurecimiento.py",
+    "sha256": "a1984242dd89ceb93e72f9d205da880968ecd84f15266d3df4c936c00bae82a0"
+  },
+  {
+    "archivo": "tests/webapp/test_excel_seguro.py",
+    "sha256": "bd8d9eaa3d2b73ab2576eaf9505b0b3d609a7b1b13f42bc62da4013a512a85ea"
+  },
+  {
+    "archivo": "tests/webapp/test_exportar_autonomo.py",
+    "sha256": "6b05766b012d8499ea2dd7e74180b5cf6445978e6e5f51cdf8a47291e79f8fc2"
+  },
+  {
+    "archivo": "tests/webapp/test_gestion_usuarios.py",
+    "sha256": "4ad9b7134954f24cb398bfd68af4b3633ba68e2d078e092e91b4ef98719defd9"
+  },
+  {
+    "archivo": "tests/webapp/test_jerarquia_permisos.py",
+    "sha256": "8c79e5b4bca71b9e5f7042a10af9476c4d8287eddae2b36ef6724acb2ae808b6"
+  },
+  {
+    "archivo": "tests/webapp/test_limites_http.py",
+    "sha256": "d150270addb3682bc72255e4281a1690742e3bd7de5611c41bd9a188ab474793"
+  },
+  {
+    "archivo": "tests/webapp/test_perfil_usuario.py",
+    "sha256": "561904c79f79b2f552f70cae17401ebc008095691c4009739de42dcb9e42aa15"
+  },
+  {
+    "archivo": "tests/webapp/test_permisos.py",
+    "sha256": "a7895cc6b02d93b0739e107d1634369723842fd0c69659526a7118b9a40e198e"
+  },
+  {
+    "archivo": "tests/webapp/test_recuperacion_preparada.py",
+    "sha256": "d99c5998cabecd522d087fcba8a32ad71466bb3dab194f8b4517fd1ea7fe189b"
+  },
+  {
+    "archivo": "tests/webapp/test_seguridad_paquetes.py",
+    "sha256": "af89af783758cd6b896fc2291ce1e2d9602f1a43b483d2bde86daa8f69b6078e"
+  },
+  {
+    "archivo": "tests/webapp/test_servidor_autonomo.py",
+    "sha256": "19fc6f1741ef9cd4d34ebe80ed56dc4e1ef72b5dcabe7e20c697d58f27a691cb"
+  },
+  {
+    "archivo": "uv.lock",
+    "sha256": "873fbdf77fd39bf88d751646f35963037b173d6fc09ad30096599d19cec6cb74"
+  }
+]

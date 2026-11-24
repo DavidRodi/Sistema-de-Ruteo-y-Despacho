@@ -1,0 +1,45 @@
+# Entornos, caches y secretos
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+node_modules/
+
+# Datos y documentos operativos (también archivos auxiliares SQLite)
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.xlsx
+*.xlsm
+*.xls
+*.pdf
+*.txt
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.log
+respaldos/
+plantillas/
+prueba/
+exportaciones/
+scratch/
+github_preparado/
+
+# Notas locales de sesiones y configuración de casos
+PROGRESO_SESION.md
+config.toml
+window.locks--)
+~$*
