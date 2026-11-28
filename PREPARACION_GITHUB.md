@@ -12,10 +12,16 @@ BD ni archivos WAL/SHM, respaldos, documentos Excel/PDF/IPMAIL, fotos,
 plantillas/, exportaciones/, scratch/, registros ni entorno virtual.
 La suite completa permanece intacta en el espacio de trabajo original.
 
-## Pendiente antes de publicar
+## Publicación cancelada
+Por indicación del propietario, no se creará remoto ni se publicará esta copia.
+Git y GitHub CLI ya se prepararon localmente durante el intento cancelado;
+no se creó repositorio ni se subió código. Los pasos siguientes son únicamente
+referencia para una solicitud futura explícita, no autorización para ejecutarlos.
+
+## Referencia histórica: antes de publicar
 1. Validar cuenta, organización y repositorio PRIVADO autorizados.
-2. Tener Git instalado desde un canal corporativo autorizado. No estaba disponible
-   al preparar esta copia; no se creó un repositorio Git ni un commit.
+2. Comprobar Git instalado desde un canal corporativo autorizado.
+   No se ha creado un repositorio Git ni un commit en esta copia.
 3. Autenticar localmente con el método autorizado. Nunca pegar tokens en chat,
    scripts, comandos guardados, URL remota ni archivos de configuración.
 4. Revisar código/activos incluidos y sus licencias, sobre todo JS de terceros.

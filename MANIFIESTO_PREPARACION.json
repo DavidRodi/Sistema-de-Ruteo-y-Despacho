@@ -88,8 +88,8 @@
     },
     {
       "archivo": "app/controllers/administracion.py",
-      "bytes": 10661,
-      "sha256": "091deb7d7c3dafecaf4526b880553950e0cce663445a2639d71ef9aef3251c13"
+      "bytes": 10700,
+      "sha256": "b2e0366516e77d01dcf528ec9214b491be96d0087015ecad3f846a376f6a4170"
     },
     {
       "archivo": "app/controllers/asignar_unidades.py",
@@ -278,8 +278,8 @@
     },
     {
       "archivo": "app/infrastructure/database.py",
-      "bytes": 3671,
-      "sha256": "8f4ff5b303f55b02085e1770c2e315be33a4c6518339f20199ab751867e0da5d"
+      "bytes": 3803,
+      "sha256": "991881f3aa8c6b55a5d38fb52b527156763dd6daf5ea6bff55dcbee6888254dd"
     },
     {
       "archivo": "app/infrastructure/excel.py",
@@ -337,6 +337,11 @@
       "sha256": "c0148dd39d815bff344d9b2992ea6b6560bdd0ec499c466814f9e5a3efef829b"
     },
     {
+      "archivo": "app/infrastructure/respaldo_rol_retirado.py",
+      "bytes": 1496,
+      "sha256": "7d1f8cc913cdb71e51b5aeca01286d03ea50b473469d486415d3f85166195591"
+    },
+    {
       "archivo": "app/infrastructure/servidor.py",
       "bytes": 3880,
       "sha256": "19b34a1937d34c6b4211c557ac8e7decce54e2cd5a2347ac6581e47585e6c0ee"
@@ -363,8 +368,8 @@
     },
     {
       "archivo": "app/models/entities.py",
-      "bytes": 12403,
-      "sha256": "2160a1efd20beb32aca6e71298f30d7fd771f0787e3659f1eefa03f864ebce96"
+      "bytes": 12383,
+      "sha256": "e5887ce24fda5098c649aa247ab86f2a932af38c47a5ae15b42393c177c8dce1"
     },
     {
       "archivo": "app/models/perfil_usuario.py",
@@ -433,8 +438,8 @@
     },
     {
       "archivo": "app/services/auth.py",
-      "bytes": 5533,
-      "sha256": "6ffe9728838227e18553f9246f713994add90a106ccfce69c56ed7f97407ae8f"
+      "bytes": 5773,
+      "sha256": "cd6d9c011eea41d144f2eaeac09be45731f5937c8613f91c93c387d0622d2ce4"
     },
     {
       "archivo": "app/services/avisos.py",
@@ -483,8 +488,8 @@
     },
     {
       "archivo": "app/services/dashboard.py",
-      "bytes": 4383,
-      "sha256": "29c270fec66a1a54c2189a1987966592ad29e2e35815415a88a9dc5942ef4a20"
+      "bytes": 5348,
+      "sha256": "2f7fd8b9170686aee718c735ec5209386bcde8e9f030eff8c44560a80f28b68a"
     },
     {
       "archivo": "app/services/desco.py",
@@ -628,8 +633,8 @@
     },
     {
       "archivo": "app/services/permisos.py",
-      "bytes": 6759,
-      "sha256": "7704e482a86b77b74b5ca6adafdc25a180e2a628946222b0098298ae1e3a03cf"
+      "bytes": 6472,
+      "sha256": "a140b2f7ebcc7b06e7cc5f444ac35892ae9c825cc43a8db29124c00e888dc044"
     },
     {
       "archivo": "app/services/pool_real.py",
@@ -652,9 +657,14 @@
       "sha256": "390c50950904c783875fe7b0656985ef4feefbdc747cc0050d6872eeff1ba756"
     },
     {
+      "archivo": "app/services/retirar_empleado.py",
+      "bytes": 1408,
+      "sha256": "08524e093f11af1ee5e81549989261fbc86e6400726b10df7ff8526d54fbd231"
+    },
+    {
       "archivo": "app/services/roles.py",
-      "bytes": 4408,
-      "sha256": "c0769d9ae09f04d9a1c673eab21618d84f9645ac0217bb4bfbb9b2eb5ce7b542"
+      "bytes": 4592,
+      "sha256": "4eec3f0bd4fefa6b5a4baab7cf9bb71167bc9ee6ca67ead107ee0d8dc7122800"
     },
     {
       "archivo": "app/services/ruteo.py",
@@ -668,8 +678,8 @@
     },
     {
       "archivo": "app/services/shortrec.py",
-      "bytes": 6655,
-      "sha256": "d72dc0144cf77fd5007f972ba52b98ef1e2c106f3bb488f756950aab15fdb90e"
+      "bytes": 7317,
+      "sha256": "d49b42e25a1a64013335c9ce3ce1e8bcd96420293485e553f377d98d01825829"
     },
     {
       "archivo": "app/services/tarimas_ruta.py",
@@ -762,6 +772,11 @@
       "sha256": "b0c751b9b52c8d29a3adccde23220fdc5233ea08ac73cd1486104bbd08259fb3"
     },
     {
+      "archivo": "app/static/barras-operativas.css",
+      "bytes": 5417,
+      "sha256": "c5ac12915833ad029f954a84c48d9b3b281dc4b3c21a28468754988987d43e2f"
+    },
+    {
       "archivo": "app/static/bitacora.js",
       "bytes": 1758,
       "sha256": "bfae72de8176c7165ca8f30b7251db3828d3d6a974917a327997e29a95752245"
@@ -807,14 +822,24 @@
       "sha256": "4a58da14f9125619d470cff052167852aebccda5e5e93d63767c425a1eb1b580"
     },
     {
+      "archivo": "app/static/dashboard-listas.css",
+      "bytes": 6933,
+      "sha256": "f892ffd4f54be95eb21c5b6874b4beb70ad05eb4199618e1888cc6e3f5496c09"
+    },
+    {
+      "archivo": "app/static/dashboard-listas.js",
+      "bytes": 4879,
+      "sha256": "603c0dff067b3ced317d94635a2505fec42ad4630c007ad70aec06963cd1dfcf"
+    },
+    {
       "archivo": "app/static/dashboard.css",
-      "bytes": 4958,
-      "sha256": "08eee66ebbebf5b20a801c7799068685917659e9335bc6c19ebb41287f122d7b"
+      "bytes": 10816,
+      "sha256": "a1e400d379c0d767be116771c4c322f2abcaba01b97193de82b1ff948a1336a6"
     },
     {
       "archivo": "app/static/dashboard.js",
-      "bytes": 914,
-      "sha256": "6e7640e40d1690e7daf0588be24e289c4977c36cb23d2f9778cc84bea6612ea5"
+      "bytes": 2264,
+      "sha256": "4f2e86e6fc83c5d4822a133621128b7f0bc1b4d6a6814b92ff44389afbed2369"
     },
     {
       "archivo": "app/static/despacho.css",
@@ -823,8 +848,8 @@
     },
     {
       "archivo": "app/static/despacho.js",
-      "bytes": 1397,
-      "sha256": "f7b0f17392e29cfab6cdc33d53fdc792f04314546523f907f42c04a904f877a4"
+      "bytes": 1289,
+      "sha256": "7dd8087d9dfeeffc69d3db9c437b7cb5393b37d59bd83a85b3059a004ed7a996"
     },
     {
       "archivo": "app/static/dividir-ruta.css",
@@ -857,6 +882,16 @@
       "sha256": "d7e198008d06e2a309c938300edd69c8fa1886788b2124880eec3b2fc6c67452"
     },
     {
+      "archivo": "app/static/espacio-tablas.css",
+      "bytes": 756,
+      "sha256": "196de2e1324127b95062537d9e55eb5b3ac4ed641702c769b8cb5257659cb8df"
+    },
+    {
+      "archivo": "app/static/espacio-tablas.js",
+      "bytes": 2883,
+      "sha256": "b3774aecf40f6b32d439a967751a04bc4b707a3a1869f27d4d2ae6e2b7ec74a6"
+    },
+    {
       "archivo": "app/static/estatus-compacto.css",
       "bytes": 3783,
       "sha256": "b79a11e239f8db3672d55bc2a78234296f15f6836cb8e826fbbcccc7886be364"
@@ -868,8 +903,8 @@
     },
     {
       "archivo": "app/static/estatus.js",
-      "bytes": 10269,
-      "sha256": "2edc672992284eed794ebb53301eb88c5307295c7a761b6497d929e64cfdd5f2"
+      "bytes": 9574,
+      "sha256": "d743d3e2e4811e50f41289fb3a35cf4cd26b173a89969786152b770d957aaca9"
     },
     {
       "archivo": "app/static/htmx.min.js",
@@ -898,8 +933,8 @@
     },
     {
       "archivo": "app/static/operaciones.js",
-      "bytes": 2661,
-      "sha256": "8c6bd99c8304615f6f5d4b923dcafc26190e1095f39ea28fe899b0e1d872f34f"
+      "bytes": 3232,
+      "sha256": "514a63feaf000af2324ccfe2d1d02daee93a543db78fe81f4ec3d3afdafeed5f"
     },
     {
       "archivo": "app/static/reacomodo.css",
@@ -912,14 +947,19 @@
       "sha256": "50dfb950341ee5830e081d8ab55bd0a507e57bb25a8c048d2800cb3ff2085d93"
     },
     {
+      "archivo": "app/static/ruteo-botones.css",
+      "bytes": 3687,
+      "sha256": "448e4d639df403caa1b15c1e39f151eee5b2798bc7cb9b1a6cd9651cef7e4713"
+    },
+    {
       "archivo": "app/static/ruteo.css",
-      "bytes": 11176,
-      "sha256": "be721ad220fb8e84938bf938d00f80e0bcf20054cb2cf4398c40e3ec102212f5"
+      "bytes": 11185,
+      "sha256": "45498e117e411ededb931f5f08b2c64d4ab01f7041a710ff6f87a1a0fb9ebef9"
     },
     {
       "archivo": "app/static/ruteo.js",
-      "bytes": 4077,
-      "sha256": "b57fec719e591cf5a1e0635f17168888abbad853ca4b8d21b3dac923bd92e437"
+      "bytes": 4308,
+      "sha256": "db5d92c6ed9cfc3ebcf2b64ddf1363d6d26f5b6fa8113f8caf98c82f804b1a10"
     },
     {
       "archivo": "app/static/seguridad.css",
@@ -1028,8 +1068,8 @@
     },
     {
       "archivo": "app/views/rendering.py",
-      "bytes": 4363,
-      "sha256": "332c574e9820ebc59a1b93a0356e4488b9b7ac21ad9bedce295d348e04d8a1ca"
+      "bytes": 4528,
+      "sha256": "a01d72b607cccfa492dc2443a711b96273db5b92fcfba75623009ca95bd47929"
     },
     {
       "archivo": "app/views/ruteo.py",
@@ -1068,8 +1108,8 @@
     },
     {
       "archivo": "app/views/templates/_ayuda_dashboard.html",
-      "bytes": 2838,
-      "sha256": "1d81fa953fd884f798d893e9b9dd860bbcae2a3197feedd7224c22eba834984d"
+      "bytes": 3791,
+      "sha256": "cde77bc49f4a26e8121b936bfaa336727cb375107f6c08e8404ee99dad13b2ca"
     },
     {
       "archivo": "app/views/templates/_ayuda_despacho.html",
@@ -1093,8 +1133,8 @@
     },
     {
       "archivo": "app/views/templates/_carga_despacho_modal.html",
-      "bytes": 1687,
-      "sha256": "70af280bdd81740d8536dc4d5c63fae7ded1913367cd053d43a80b3641307dab"
+      "bytes": 1813,
+      "sha256": "b2ace109879c244d66bf76b554116809c7c245f33382ac89495e1150f011c5ed"
     },
     {
       "archivo": "app/views/templates/_carga_documento.html",
@@ -1113,8 +1153,8 @@
     },
     {
       "archivo": "app/views/templates/_carga_visibilidad.html",
-      "bytes": 1083,
-      "sha256": "1656dc3b119d9cc7934009ec42491b9532899fc18844d2a40cca2b5d84a439a1"
+      "bytes": 1208,
+      "sha256": "617d7afd702a3d440731302c94ebdb0caa41d98daa5fbda384f510ec56239963"
     },
     {
       "archivo": "app/views/templates/_catalogo_operadores.html",
@@ -1133,18 +1173,33 @@
     },
     {
       "archivo": "app/views/templates/_columnas.html",
-      "bytes": 1351,
-      "sha256": "256c4e28704c926e22e406bcccd41c53491f2da6e63b57a063d71c1ec10a2900"
+      "bytes": 1828,
+      "sha256": "9d60e476b493a014586f8f944f2d050f42002f3ecfba80a4614611546f940260"
     },
     {
       "archivo": "app/views/templates/_dashboard_caseta.html",
-      "bytes": 1317,
-      "sha256": "d30117ff7af498a3a8da29cf0eb89afddc5b0650bf85b96c98e765ee3c1ba13a"
+      "bytes": 535,
+      "sha256": "cc7eca3063532c51850cc4f0bfb0608d42361173c7542926167904589d2a7f6b"
+    },
+    {
+      "archivo": "app/views/templates/_dashboard_centro.html",
+      "bytes": 3782,
+      "sha256": "25c4dfa92bbb345d8fe0ce1fc5e673d975f055cb4887d4adf431291f9712b198"
+    },
+    {
+      "archivo": "app/views/templates/_dashboard_grafica.html",
+      "bytes": 3248,
+      "sha256": "f0b487035ad502bfcd14838b9b8536771efff7a77fcbb2fc421acbff2fd6c11a"
+    },
+    {
+      "archivo": "app/views/templates/_dashboard_listas.html",
+      "bytes": 2169,
+      "sha256": "48c4447589303650a1474fae4a15b557f0e2d1781357e4c6c75ede12011ad365"
     },
     {
       "archivo": "app/views/templates/_dashboard_permisos.html",
-      "bytes": 1434,
-      "sha256": "c6cc941d5340e0da25f8c39cfebadd7f67ddb8b4b40c6378d671018e65e5ef30"
+      "bytes": 609,
+      "sha256": "d5fa71186b609c35986e097aa5f6a4c01d96b64b2cdb420a14c468c039215fec"
     },
     {
       "archivo": "app/views/templates/_desco.html",
@@ -1180,6 +1235,11 @@
       "archivo": "app/views/templates/_filas_despacho.html",
       "bytes": 3544,
       "sha256": "d761ab2341bdde98bef13cb8181487722ec1b660bdc90edd2d0557252dfca0a9"
+    },
+    {
+      "archivo": "app/views/templates/_iconos_barra_ruteo.html",
+      "bytes": 1155,
+      "sha256": "4c8f95f1456c41757fee0542e0ddb6893db962d955d0e71036df100d7b5cbb33"
     },
     {
       "archivo": "app/views/templates/_iconos_ruteo.html",
@@ -1238,8 +1298,8 @@
     },
     {
       "archivo": "app/views/templates/_seguridad_usuarios.html",
-      "bytes": 3515,
-      "sha256": "63a60e10b550ccfdef02a0dfbc6dd2a79094494d8c14dfe8c365ca02c388af6f"
+      "bytes": 3634,
+      "sha256": "17b043ada3cf1cde33701ec83cc79eb3d98029f6e223b64204c805b35fdccebb"
     },
     {
       "archivo": "app/views/templates/_tabla_correo_ruta.html",
@@ -1268,13 +1328,13 @@
     },
     {
       "archivo": "app/views/templates/base.html",
-      "bytes": 6946,
-      "sha256": "96c5cb60d42096ffea81ac4db45b615f478357465dcea1918ef800ced8e05e6f"
+      "bytes": 7457,
+      "sha256": "0b157fec7434b479e010a8565f6b787cfd5821459c30193277358bd2c1117a19"
     },
     {
       "archivo": "app/views/templates/bitacora.html",
-      "bytes": 2281,
-      "sha256": "e27ff5fa0529c9852d082e714c52e3e19942c5bc710a8e4faec9f879adb0a34b"
+      "bytes": 2241,
+      "sha256": "0a7f293c0b754e0147412d8f2223f8fcf06db86ac667f26a7b9fc8f95e48b9f7"
     },
     {
       "archivo": "app/views/templates/bitacora_cambios.html",
@@ -1303,18 +1363,18 @@
     },
     {
       "archivo": "app/views/templates/crear_ruteo.html",
-      "bytes": 5485,
-      "sha256": "4e71626d7149c8d2fd070d0d9e411446190dd3911167cad3b8a78a6cf19084d4"
+      "bytes": 5781,
+      "sha256": "3954df0d9a92624d36f3527a1c9e4c7d060e5621a91212dd2c827224e3ec86db"
     },
     {
       "archivo": "app/views/templates/dashboard.html",
-      "bytes": 6957,
-      "sha256": "d65f2eb335336f084f87e73cd2e4d6883a87a13c206c6f7f689c5a76fb1e84ef"
+      "bytes": 2697,
+      "sha256": "0e173ac6c26d2c5a4aff6e8a507b3a89cec203a60560f195501ec8795952484e"
     },
     {
       "archivo": "app/views/templates/despacho.html",
-      "bytes": 2690,
-      "sha256": "413419c0bde4c0053c3876b0ea182e373a2c418e50ee4738d4c211d04cb36782"
+      "bytes": 3070,
+      "sha256": "a0bb8ef7423717677fd9b3757fd3b8d6e6009367dc1a26b0fa3ce715579fd538"
     },
     {
       "archivo": "app/views/templates/documento_despacho.html",
@@ -1333,13 +1393,13 @@
     },
     {
       "archivo": "app/views/templates/estatus.html",
-      "bytes": 4137,
-      "sha256": "157569ff1d70e60f6fa364ba71d4421163421915a5e4f49869d485f51a36a451"
+      "bytes": 4512,
+      "sha256": "63d89952752580413ad5a166b9f0e31587dd466f33e6f50be2ac28ea3fbc0e5c"
     },
     {
       "archivo": "app/views/templates/ipmail.html",
-      "bytes": 4523,
-      "sha256": "a8839f28e1c9b51825c6aa9049221e0c3fbaf918a757a1d15f44078c2a32a9d6"
+      "bytes": 4554,
+      "sha256": "12aa380322c11f27320b357c89c67eccb303c5ff46e72630701f3dd5c7ab275e"
     },
     {
       "archivo": "app/views/templates/recuperacion.html",
@@ -1348,8 +1408,8 @@
     },
     {
       "archivo": "app/views/templates/ruteo.html",
-      "bytes": 2238,
-      "sha256": "374a17d89ac0d3ec61ed5f922511e37986c3668bebb01f3da24bb17c6a2ed121"
+      "bytes": 2654,
+      "sha256": "a98e8228b846f73be8711aa778d8693e3e4cd5831cbb16850e668ea92eab7b26"
     },
     {
       "archivo": "app/views/templates/sin_acceso.html",
@@ -1358,13 +1418,13 @@
     },
     {
       "archivo": "app/views/templates/visibilidad_ruteo.html",
-      "bytes": 2635,
-      "sha256": "5367d376f766e626e8002794c65d1b9b07f9b40f59c937a795dcec8d6a5b4b3b"
+      "bytes": 2599,
+      "sha256": "c1d5ebbe102ade2edafac05d7f92a6dde2f4bc0023e8d555b025b7aceeb8152e"
     },
     {
       "archivo": "CREAR_USUARIO.bat",
-      "bytes": 389,
-      "sha256": "56924fc4c9841c57783004b5c1240905d0c9d2f7addf4a53d363a309c45b47ff"
+      "bytes": 445,
+      "sha256": "9f213fcd664ba4b83b2e5161eeab03310ba2145edeeaa11ad4416e8650e55c4d"
     },
     {
       "archivo": "deploy/ENDURECIMIENTO.md",
@@ -1393,18 +1453,18 @@
     },
     {
       "archivo": "GESTION_USUARIOS.md",
-      "bytes": 3104,
-      "sha256": "d9a5c67eed66602c74717f90af06397aa5bd8301d1677b4b70603ca738f910d2"
+      "bytes": 4091,
+      "sha256": "1b2d85004bce38786c4ed940ed89ba354269c95e7cade6b05b45afe5a604fde7"
     },
     {
       "archivo": "INVENTARIO_CODIGO.json",
-      "bytes": 43881,
-      "sha256": "8426c89470597d111b40f6d072456add77af94d673ef83127bdbfbc7a1aa2835"
+      "bytes": 46414,
+      "sha256": "b04bdac37a7d94749658e7dee1560d5d0b24ff667bec23272eeb6185265a8c4b"
     },
     {
       "archivo": "LEEME_CARPETAS.md",
-      "bytes": 1974,
-      "sha256": "a3a2446ec28d7bc91a16da637ae4694523d8e53b5a6c3f311375ab290156ea20"
+      "bytes": 2314,
+      "sha256": "96c50eee3d5812d74aee2554c7caf2f2e8c18b74fec5c42fa5e16d82da6f988f"
     },
     {
       "archivo": "MAPA_ACCIONES.md",
@@ -1413,8 +1473,8 @@
     },
     {
       "archivo": "PREPARACION_GITHUB.md",
-      "bytes": 3031,
-      "sha256": "4301d3fb733d6a7344df86c0ed6c0c68ac13a6a9972e1f63c80cff1570318f98"
+      "bytes": 3379,
+      "sha256": "8823684f74dde242ee15081d2030cc82e9ad69075fb14126a2070b5fd25fe317"
     },
     {
       "archivo": "pyproject.toml",
@@ -1423,13 +1483,18 @@
     },
     {
       "archivo": "README.md",
-      "bytes": 4029,
-      "sha256": "99cda37617bcd809f40ee750b29e464343f43b164f0e90e0d1910fcdb47a5f9d"
+      "bytes": 4558,
+      "sha256": "d8ac0f87d39965861579e98f2f746880694939122ccfc1a30af1d42fb5ebd65d"
     },
     {
       "archivo": "RECUPERACION_CORREO_PENDIENTE.md",
       "bytes": 5110,
       "sha256": "0d8fb8418526e49ca4d77544349ac63e643ebf380c6e25b75c3198bc0341c858"
+    },
+    {
+      "archivo": "RESULTADO_ACTUALIZACION.md",
+      "bytes": 1604,
+      "sha256": "456c36127d53de60ddb5fea3bf641df52237648942637cfdbc65a718ec8636c9"
     },
     {
       "archivo": "ruteo_sync/__init__.py",
@@ -1518,13 +1583,13 @@
     },
     {
       "archivo": "SEGURIDAD_USUARIOS.md",
-      "bytes": 3813,
-      "sha256": "c0ff1377db074bf18bc79dea0eaf1cc431361e76cff54a1028f6c71b3c9d4de0"
+      "bytes": 4333,
+      "sha256": "fd472ef4900613c8db4a4d23ff52de9c2c5ed1ae20d1e1cb2b3aa0db4bc1328e"
     },
     {
       "archivo": "tests/conftest.py",
-      "bytes": 214,
-      "sha256": "4d5db2898cbf3f4d785b9ef4ef21a889ff4c3fa0d6334706ef5594e5f6e1ed1d"
+      "bytes": 580,
+      "sha256": "d1b2d29f5261e8c6a13f92b26596b559f823913532dc5aa4a3f30c530c43b4e6"
     },
     {
       "archivo": "tests/webapp/__init__.py",
@@ -1533,13 +1598,13 @@
     },
     {
       "archivo": "tests/webapp/cuentas_ficticias.py",
-      "bytes": 1243,
-      "sha256": "f31f4bed69836a85c6dc9e86c3cd777a2cccf835c4dc3552f678bc9af1b48616"
+      "bytes": 1245,
+      "sha256": "e5dc15d3827b7c0c840a4ce547a09eb39b8647f65330a271abb2cde92f9699fa"
     },
     {
       "archivo": "tests/webapp/test_catalogo_roles.py",
-      "bytes": 5088,
-      "sha256": "a8872c178cbdd24a23f4a7dcb57213c78ad629471b37c1a65cf37630b05b6c6d"
+      "bytes": 5072,
+      "sha256": "79e2b9a42207a0a9cf46cf94b0b4a2f5b001c95ada66f710651e312bd0c142c2"
     },
     {
       "archivo": "tests/webapp/test_consultas_eficientes.py",
@@ -1547,9 +1612,14 @@
       "sha256": "2795bd41e684d763fbe1099fbe52c52053f542d90c6d0d983d8eb95ec1a281f4"
     },
     {
+      "archivo": "tests/webapp/test_controles_autorizados.py",
+      "bytes": 6677,
+      "sha256": "5e2fa9f41e087a2c954363082f62edf31b9833d0e79780639ec52b723305161d"
+    },
+    {
       "archivo": "tests/webapp/test_endurecimiento.py",
-      "bytes": 2743,
-      "sha256": "a1984242dd89ceb93e72f9d205da880968ecd84f15266d3df4c936c00bae82a0"
+      "bytes": 2722,
+      "sha256": "55b675c509cd5988df7d67af1616218670f7898212d8bd7ca3b1959110ae65bc"
     },
     {
       "archivo": "tests/webapp/test_excel_seguro.py",
@@ -1563,18 +1633,28 @@
     },
     {
       "archivo": "tests/webapp/test_gestion_usuarios.py",
-      "bytes": 7656,
-      "sha256": "4ad9b7134954f24cb398bfd68af4b3633ba68e2d078e092e91b4ef98719defd9"
+      "bytes": 7658,
+      "sha256": "fc3cc43eafc7e66d0c4e373246aabe324f9110969e12f8d6500d3fa9a245c347"
     },
     {
       "archivo": "tests/webapp/test_jerarquia_permisos.py",
-      "bytes": 8748,
-      "sha256": "8c79e5b4bca71b9e5f7042a10af9476c4d8287eddae2b36ef6724acb2ae808b6"
+      "bytes": 8764,
+      "sha256": "b87f3285f53ae7819e50a9f459ecd50ea3924475d22bf9353b10659ed3a0c3b6"
     },
     {
       "archivo": "tests/webapp/test_limites_http.py",
       "bytes": 12828,
       "sha256": "d150270addb3682bc72255e4281a1690742e3bd7de5611c41bd9a188ab474793"
+    },
+    {
+      "archivo": "tests/webapp/test_migracion_permisos.py",
+      "bytes": 1968,
+      "sha256": "adebc68568ecf68fe7af1e5f447aae0506d74d1d2cc0fd886ba0780b3371b795"
+    },
+    {
+      "archivo": "tests/webapp/test_multiusuario.py",
+      "bytes": 3563,
+      "sha256": "71432b937a83261389e1188558f9501a104dcf1dd50f475ee3411bdd10ae6000"
     },
     {
       "archivo": "tests/webapp/test_perfil_usuario.py",
@@ -1583,8 +1663,8 @@
     },
     {
       "archivo": "tests/webapp/test_permisos.py",
-      "bytes": 9609,
-      "sha256": "a7895cc6b02d93b0739e107d1634369723842fd0c69659526a7118b9a40e198e"
+      "bytes": 9896,
+      "sha256": "bd42b9642ee2fcd0dce8e1d204260276a89fc591768ad3e3cdfaf6b077141283"
     },
     {
       "archivo": "tests/webapp/test_recuperacion_preparada.py",
@@ -1592,14 +1672,24 @@
       "sha256": "d99c5998cabecd522d087fcba8a32ad71466bb3dab194f8b4517fd1ea7fe189b"
     },
     {
+      "archivo": "tests/webapp/test_retirar_empleado.py",
+      "bytes": 12344,
+      "sha256": "bae6c866829a9ef727dcbfd167879b2928cbf813b1a1d09984d75e8852eaf559"
+    },
+    {
       "archivo": "tests/webapp/test_seguridad_paquetes.py",
-      "bytes": 6301,
-      "sha256": "af89af783758cd6b896fc2291ce1e2d9602f1a43b483d2bde86daa8f69b6078e"
+      "bytes": 6309,
+      "sha256": "a632a9330a8c36ba2d0ef2103eef9c1405a7fee45a6a31bd7b2c59a148b2e906"
     },
     {
       "archivo": "tests/webapp/test_servidor_autonomo.py",
       "bytes": 4575,
       "sha256": "19fc6f1741ef9cd4d34ebe80ed56dc4e1ef72b5dcabe7e20c697d58f27a691cb"
+    },
+    {
+      "archivo": "tests/webapp/test_superadmin_total.py",
+      "bytes": 2694,
+      "sha256": "a1e9e13f459228b1e8dfc4abe3a7dd5eadb4cf1cfd832cfece0a470c1b09a04f"
     },
     {
       "archivo": "uv.lock",
@@ -1608,8 +1698,8 @@
     },
     {
       "archivo": "VERIFICACION.md",
-      "bytes": 2721,
-      "sha256": "547f8f882eb6c78b092cf55a60427617885d7a2b0110e743f83dfe73ea9d3666"
+      "bytes": 3384,
+      "sha256": "e6a22157508009b53beb6edb639407d0a5571f1df92be6bc0241f26912c8e497"
     }
   ]
 }

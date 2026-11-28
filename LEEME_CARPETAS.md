@@ -5,7 +5,11 @@
 - **sistema_limpio**: el mismo código verificado para instalar desde cero. Consultar
   README.md para crear entorno, cuenta inicial y SUPERADMIN antes del arranque.
 
-Ambas contienen los cambios de seguridad y limpieza de eficiencia actuales.
+Ambas contienen los cambios actuales de seguridad, eficiencia, gestión de usuarios,
+ID automático, correo de contacto, cambio obligatorio y vencimiento de contraseña.
+Empleado está retirado; los usuarios afectados quedan sin rol ni acceso hasta
+reasignación explícita. «Olvidé mi contraseña» abre sólo un aviso informativo:
+no hay envíos ni recuperación habilitada. No se publicará nada en GitHub.
 No son dos desarrollos independientes: la fuente de trabajo sigue siendo el
 proyecto original. Las copias no se sincronizan automáticamente.
 

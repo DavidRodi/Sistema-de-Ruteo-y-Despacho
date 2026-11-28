@@ -1,5 +1,16 @@
 # Verificación de la preparación local
 
+## Actualización del 24 de noviembre de 2026
+
+Se sincronizaron las fuentes vigentes de app, ruteo_sync y deploy, los lanzadores
+actualizados y la suite sintética distribuible. Incluye gestión de usuarios,
+recuperación informativa inactiva y retiro definitivo del rol Empleado.
+Las mediciones siguientes son históricas y no sustituyen los resultados de la
+suite actual, indicados en RESULTADO_ACTUALIZACION.md. No se probó contra la BD
+operativa ni se reinició el servicio. Las dos copias se comparan con SHA256.
+
+## Resultados históricos
+
 - Suite final endurecida en copia distribuible: **131 pruebas aprobadas**, una
   advertencia de deprecación Starlette/httpx; ninguna prueba fallida.
 - Regresión ampliada original: 141 aprobadas y cinco fallos de expectativas de
@@ -31,7 +42,8 @@
   por defecto hasta validar recursos/concurrencia/dimensiones.
 - Docker no disponible: build y escaneo de imagen Linux pendientes. Resolver CA
   corporativa/TLS en build aprobado antes de publicar (ver deploy/PRUEBAS_EN_LINEA.md).
-- Git no disponible: no existe commit, remoto ni publicación.
+- Durante aquella validación Git no estaba disponible. Actualmente las herramientas
+  están preparadas, pero la publicación fue cancelada: no hay commit ni remoto.
 
 La revisión técnica no autoriza publicar código interno ni certifica ausencia
 absoluta de secretos. Se requiere destino privado aprobado y revisión de activos

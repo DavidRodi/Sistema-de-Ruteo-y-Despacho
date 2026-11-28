@@ -17,7 +17,7 @@ El servidor rechaza también los POST manuales que intenten asignar acciones a r
 
 ### Conversión de configuraciones anteriores
 Al iniciar con el código nuevo se convierte cada conjunto de acciones directas de
-un rol en un permiso vinculado. Las excepciones personales se convierten en roles
+un rol en un permiso vinculado. Las excepciones personales de roles vigentes se convierten en roles
 individuales con su permiso propio, sin heredar accesos adicionales. Las columnas
 legadas quedan vacías y ya no conceden autoridad. No se modifica la contraseña.
 Antes de convertir una BD en disco se crea respaldo SQLite consistente, se verifica
@@ -25,6 +25,14 @@ su integridad y se escribe SHA256. La conversión es transaccional e idempotente
 registra auditoría. Debe activarse mediante un reinicio planificado, no en caliente.
 Las capacidades antes implícitas (Dashboard, exportaciones y notas) se conservan
 una sola vez como acciones explícitas; los permisos nuevos no las reciben solos.
+
+## Rol retirado
+Empleado desaparece del catálogo y no vuelve a sembrarse. No hay rol por defecto:
+las altas exigen elegir uno vigente. La migración revoca sus sesiones y retira
+sus asignaciones y vínculos sin borrar cuentas ni conceder un rol sustituto.
+Usuarios afectados quedan sin rol y sin acceso hasta asignación explícita por
+Superadmin. Las excepciones del rol retirado tampoco se convierten en otro rol.
+Se conserva auditoría; el retiro requiere respaldo y reinicio planificado.
 
 ## Uso
 - **Permisos:** Crear permiso, buscar acciones, seleccionarlas y revisar antes

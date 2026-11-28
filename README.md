@@ -6,6 +6,7 @@ Status, Base de despacho, Dashboard y administración de accesos.
 **Destino: repositorio privado dentro de una organización autorizada.**
 Esta copia no contiene base operativa, documentos fuente ni respaldos.
 No es una configuración aprobada para exponer el servicio a Internet.
+La publicación en GitHub está cancelada: esta carpeta es únicamente una copia local.
 
 ## Requisitos
 - Python 3.11 o superior y `uv`.
@@ -25,14 +26,19 @@ No copiar el entorno Python de otra computadora. `uv.lock` fija dependencias.
 
 ## Primer arranque local
 ```powershell
-uv run --no-sync --index-url https://pypi.ci.artifacts.walmart.com/artifactory/api/pypi/external-pypi/simple --allow-insecure-host pypi.ci.artifacts.walmart.com python -m app.services.auth administrador --nombre "Administrador local"
-uv run --no-sync --index-url https://pypi.ci.artifacts.walmart.com/artifactory/api/pypi/external-pypi/simple --allow-insecure-host pypi.ci.artifacts.walmart.com python -m app.controllers.administracion administrador
+uv run --no-sync --index-url https://pypi.ci.artifacts.walmart.com/artifactory/api/pypi/external-pypi/simple --allow-insecure-host pypi.ci.artifacts.walmart.com python -m app.services.auth administrador --nombre "Administrador local" --correo "administrador@example.invalid" --rol superadmin
 uv run --no-sync --index-url https://pypi.ci.artifacts.walmart.com/artifactory/api/pypi/external-pypi/simple --allow-insecure-host pypi.ci.artifacts.walmart.com python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
-El primer comando solicita contraseña localmente y no la muestra. El segundo
-activa el primer SUPERADMIN y crea un respaldo; sólo funciona si todavía no existe
-uno activo. No hay cuentas ni contraseñas predeterminadas.
+Sustituye el correo de ejemplo por un contacto válido. El primer comando crea
+explícitamente el primer Superadmin desde consola local autorizada. La contraseña
+inicial es el usuario `administrador` y debe cambiarse al primer acceso. No hay
+cuentas precreadas. El mecanismo heredado `ACTIVAR_SUPERADMIN.bat` sólo se usa para
+una cuenta existente sin Superadmin activo; no es necesario tras el alta explícita
+`--rol superadmin`. Para altas posteriores selecciona el rol
+adecuado: no existe Empleado ni se asigna un rol automáticamente.
+La contraseña definitiva requiere 8–12 caracteres, mayúscula, número y signo;
+vence a los 30 días. Ver `GESTION_USUARIOS.md`.
 Abrir http://127.0.0.1:8000. Se crea una base vacía; no aparecen rutas hasta cargarlas.
 
 ## Base y configuración
@@ -52,6 +58,8 @@ carga archivos `.env` automáticamente.
 - El legado XLSM sólo se habilita indicando una plantilla aprobada explícita
   en RUTEO_PLANTILLA_STATUS; no es necesario para el uso normal.
 - Cargar catálogos e importaciones desde la interfaz con entradas autorizadas.
+- El login incluye «Olvidé mi contraseña» hacia una pantalla informativa.
+  La recuperación y los envíos de correo siguen desactivados.
 - El ejemplo Dispatch requiere una fuente aprobada en RUTEO_DISPATCH_EJEMPLO.
 - El módulo CLI Excel heredado requiere `config.toml` local y libros autorizados;
   no forma parte del arranque web básico ni de la prueba distribuible.

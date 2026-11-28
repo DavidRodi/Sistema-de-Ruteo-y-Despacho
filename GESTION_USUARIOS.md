@@ -26,7 +26,8 @@ SSO corporativo. Nunca usar una contraseña corporativa en este formulario local
 
 ## Compatibilidad y activación
 
-- No se cambian las contraseñas ni roles existentes.
+- No se cambian las contraseñas. El rol retirado Empleado se elimina sin
+  sustitución automática; los demás roles conservan sus asignaciones.
 - Cuentas anteriores reciben perfil/ID y 30 días de gracia desde la migración;
   no se inventan correos ni se impide su entrada por faltar correo.
 - La migración es aditiva, idempotente y respaldada con SQLite backup + SHA256.
@@ -34,9 +35,22 @@ SSO corporativo. Nunca usar una contraseña corporativa en este formulario local
 - La función Python `crear_cuenta` también exige correo y rechaza contraseñas
   elegidas por el llamador. Las cuentas heredadas se conservan por migración,
   no mediante una excepción del servicio de altas. Las pruebas usan fixtures propias.
-- CLI: `uv run python -m app.services.auth usuario --nombre "Nombre" --correo correo`.
+- CLI: `uv run python -m app.services.auth usuario --nombre "Nombre" --correo correo --rol clave_del_rol`.
 - Recuperación autorizada por consola privada conserva su límite de acceso local,
   aplica política nueva y obliga al usuario a cambiar de nuevo su clave temporal.
+
+## Retiro del rol Empleado
+
+- No existe como rol inicial, opción de alta ni valor predeterminado.
+- No puede recrearse con esa clave ni ese nombre; sólo Superadmin está protegido.
+- Las altas web y CLI exigen seleccionar explícitamente un rol existente.
+- La migración retira sus vínculos de permisos y asignaciones; revoca las sesiones
+  afectadas sin borrar las cuentas, perfiles, contraseñas ni historia de auditoría.
+- Usuarios afectados quedan «Sin rol / Sin acceso». Un Superadmin puede asignarles
+  un rol válido y activar la cuenta desde administración; no se elige uno por ellos.
+- Cuentas sin asignación no reciben ningún rol al reiniciar ni pueden iniciar sesión.
+- Antes de aplicar el retiro a una BD existente se crea respaldo SQLite verificado
+  con SHA256. El retiro es transaccional e idempotente, sin reinicio en esta entrega.
 
 ## Correo: sigue inactivo
 
